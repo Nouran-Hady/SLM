@@ -1,0 +1,3 @@
+A,B,metric,A_wrong_B_right,A_right_B_wrong,p_value
+SLM + BM25 RAG,SLM + QLoRA (teacher distilled),em,32,2,6.938353180885315e-08
+SLM + QLoRA (gold answers),SLM + QLoRA (teacher distilled),em,12,15,0.7011080384254456

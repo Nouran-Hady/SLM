@@ -1,0 +1,2347 @@
+[
+  {
+    "id": "5ab5d6155542997d4ad1f1fa",
+    "raw": "{\"reasoning\":\"The document mentions that David Coverdale compiled the tracks for The Early Years album by Whitesnake. It also states that David Coverdale was inducted into the Rock and Roll Hall of Fame as a member of Deep Purple. Therefore, the man who compiled the tracks for The Early Years was a part of Deep Purple when they were inducted into the Rock and Roll Hall of Fame.\",\"answer\":\"Deep Purple\",\"selected_titles\":[\"The Early Years (Whitesnake album)\",\"David Coverdale\"]}",
+    "answer": "Deep Purple",
+    "reasoning": "The document mentions that David Coverdale compiled the tracks for The Early Years album by Whitesnake. It also states that David Coverdale was inducted into the Rock and Roll Hall of Fame as a member of Deep Purple. Therefore, the man who compiled the tracks for The Early Years was a part of Deep Purple when they were inducted into the Rock and Roll Hall of Fame.",
+    "selected_titles": [
+      "The Early Years (Whitesnake album)",
+      "David Coverdale"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 10.926806688308716,
+    "new_tokens": 104
+  },
+  {
+    "id": "5a7b1c6b55429931da12c9ca",
+    "raw": "{\"reasoning\":\"Johnny Edwards has been a member of multiple rock bands including Buster Brown, Montrose, King Kobra, Wild Horses, Northrup, Royal Jelly, and Foreigner. Ian Anderson is primarily known for his work with Jethro Tull and has also been involved in other projects like Aneuretical and Afternoon Records. However, when comparing the number of bands they have joined, Johnny Edwards has participated in more bands than Ian Anderson.\",\"answer\":\"Johnny Edwards had joined the greater number of bands.\",\"selected_titles\":[\"Johnny Edwards (musician)\", \"Wild Horses (US rock band)\", \"King Kobra III\", \"Afternoon Records\"]}",
+    "answer": "Johnny Edwards had joined the greater number of bands.",
+    "reasoning": "Johnny Edwards has been a member of multiple rock bands including Buster Brown, Montrose, King Kobra, Wild Horses, Northrup, Royal Jelly, and Foreigner. Ian Anderson is primarily known for his work with Jethro Tull and has also been involved in other projects like Aneuretical and Afternoon Records. However, when comparing the number of bands they have joined, Johnny Edwards has participated in more bands than Ian Anderson.",
+    "selected_titles": [
+      "Johnny Edwards (musician)",
+      "Wild Horses (US rock band)",
+      "King Kobra III",
+      "Afternoon Records"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.3333333333333333,
+    "tool_f1": 0.3333333333333333,
+    "tool_exact": 0,
+    "seconds": 12.83470869064331,
+    "new_tokens": 136
+  },
+  {
+    "id": "5ab9379a554299753720f79d",
+    "raw": "{\"reasoning\":\"University of New South Wales is established in 1949, while Purbanchal University is established in 1993. Therefore, University of New South Wales was established first.\",\"answer\":\"University of New South Wales was established first.\",\"selected_titles\":[\"University of New South Wales\", \"Purbanchal University\"]}",
+    "answer": "University of New South Wales was established first.",
+    "reasoning": "University of New South Wales is established in 1949, while Purbanchal University is established in 1993. Therefore, University of New South Wales was established first.",
+    "selected_titles": [
+      "University of New South Wales",
+      "Purbanchal University"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.7692307692307693,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 7.798253059387207,
+    "new_tokens": 72
+  },
+  {
+    "id": "5ab997ad554299131ca4238c",
+    "raw": "{\"reasoning\":\"From Document 5, we learn that Lakshmi Shankar was the mother-in-law of L. Subramaniam. In Document 1, it is mentioned that Viji Subramaniam, who is the daughter of L. Subramaniam, was noted for her performances in both Indian classical systems. Therefore, the acclaimed Indian violinist noted for her performances is L. Subramaniam, and she is known for performing Hindustani Classical Music and Fusion.\",\"answer\":\"L. Subramaniam is noted for performing Hindustani Classical Music and Fusion\",\"selected_titles\":[\"Lakshmi Shankar\",\"Viji Subramaniam\"]}",
+    "answer": "L. Subramaniam is noted for performing Hindustani Classical Music and Fusion",
+    "reasoning": "From Document 5, we learn that Lakshmi Shankar was the mother-in-law of L. Subramaniam. In Document 1, it is mentioned that Viji Subramaniam, who is the daughter of L. Subramaniam, was noted for her performances in both Indian classical systems. Therefore, the acclaimed Indian violinist noted for her performances is L. Subramaniam, and she is known for performing Hindustani Classical Music and Fusion.",
+    "selected_titles": [
+      "Lakshmi Shankar",
+      "Viji Subramaniam"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.28571428571428575,
+    "tool_f1": 0.5,
+    "tool_exact": 0,
+    "seconds": 13.252366542816162,
+    "new_tokens": 140
+  },
+  {
+    "id": "5ae75a4c5542997b22f6a6f1",
+    "raw": "{\"reasoning\":\"The document 'Bart the Fink' states that the episode aired on February 11, 1996, and involves Krusty the Clown. The question asks about the host of a kiddie show in the episode, which is Krusty the Clown. No other document directly mentions the host of a specific kiddie show in relation to this episode.\", \"answer\":\"Krusty the Clown\",\"selected_titles\":[\"Bart the Fink\"]}",
+    "answer": "Krusty the Clown",
+    "reasoning": "The document 'Bart the Fink' states that the episode aired on February 11, 1996, and involves Krusty the Clown. The question asks about the host of a kiddie show in the episode, which is Krusty the Clown. No other document directly mentions the host of a specific kiddie show in relation to this episode.",
+    "selected_titles": [
+      "Bart the Fink"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 10.108561277389526,
+    "new_tokens": 97
+  },
+  {
+    "id": "5a7fc70155429969796c1b59",
+    "raw": "{\"reasoning\":\"Bobby Godsell was the CEO of AngloGold Ashanti from 1998 to 2007. The document states that AngloGold Ashanti was formed in 2004 by the merger of AngloGold and Ashanti Goldfields Corporation.\",\"answer\":\"AngloGold Ashanti\",\"selected_titles\":[\"AngloGold Ashanti\",\"Bobby Godsell\"]}",
+    "answer": "AngloGold Ashanti",
+    "reasoning": "Bobby Godsell was the CEO of AngloGold Ashanti from 1998 to 2007. The document states that AngloGold Ashanti was formed in 2004 by the merger of AngloGold and Ashanti Goldfields Corporation.",
+    "selected_titles": [
+      "AngloGold Ashanti",
+      "Bobby Godsell"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 8.211531639099121,
+    "new_tokens": 81
+  },
+  {
+    "id": "5a8f53ad5542992414482a50",
+    "raw": "{\"reasoning\":\"The document 'Only the Brave (2006 film)' states that the film is about the 100th Infantry Battalion/442nd Regimental Combat Team, which is a segregated World War II fighting unit. The same document does not provide the specific year the regiment began, but it is implied that the regiment is related to World War II, which started in 1939. However, the 442nd Infantry Regiment was activated in 1943, so the infantry regiment featured in the film likely began in 1943.\",\"answer\":\"1943\",\"selected_titles\":[\"Only the Brave (2006 film)\"]}",
+    "answer": "1943",
+    "reasoning": "The document 'Only the Brave (2006 film)' states that the film is about the 100th Infantry Battalion/442nd Regimental Combat Team, which is a segregated World War II fighting unit. The same document does not provide the specific year the regiment began, but it is implied that the regiment is related to World War II, which started in 1939. However, the 442nd Infantry Regiment was activated in 1943, so the infantry regiment featured in the film likely began in 1943.",
+    "selected_titles": [
+      "Only the Brave (2006 film)"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 14.46218729019165,
+    "new_tokens": 145
+  },
+  {
+    "id": "5adfff0755429925eb1afbce",
+    "raw": "{\"reasoning\":\"Document 2 mentions that Groom Lake is approximately 25 miles south of Rachel, Nevada. Since the question asks for what is 25 miles south of Groom Lake, we need to find something north of Groom Lake that is 25 miles away. Document 2 provides this information by stating that Groom Lake is 25 miles south of Rachel, Nevada, making Rachel the correct answer.\",\"answer\":\"Rachel, Nevada\",\"selected_titles\":[\"Groom Lake (salt flat)\"]}",
+    "answer": "Rachel, Nevada",
+    "reasoning": "Document 2 mentions that Groom Lake is approximately 25 miles south of Rachel, Nevada. Since the question asks for what is 25 miles south of Groom Lake, we need to find something north of Groom Lake that is 25 miles away. Document 2 provides this information by stating that Groom Lake is 25 miles south of Rachel, Nevada, making Rachel the correct answer.",
+    "selected_titles": [
+      "Groom Lake (salt flat)"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 10.681856632232666,
+    "new_tokens": 106
+  },
+  {
+    "id": "5a7f66f155429969796c1a33",
+    "raw": "{\"reasoning\":\"The airline that merged with Braathens in 2004 is SAS Braathens, as mentioned in Document 8. The name 'SAS' stands for Scandinavian Airlines, which is the flag carrier of Sweden, Norway, and Denmark, as stated in Document 9. Therefore, the three countries part of the legal name of the airline are Sweden, Norway, and Denmark.\",\"answer\":\"Sweden, Norway, and Denmark\",\"selected_titles\":[\"Scandinavian Airlines\",\"SAS Braathens\"]}",
+    "answer": "Sweden, Norway, and Denmark",
+    "reasoning": "The airline that merged with Braathens in 2004 is SAS Braathens, as mentioned in Document 8. The name 'SAS' stands for Scandinavian Airlines, which is the flag carrier of Sweden, Norway, and Denmark, as stated in Document 9. Therefore, the three countries part of the legal name of the airline are Sweden, Norway, and Denmark.",
+    "selected_titles": [
+      "Scandinavian Airlines",
+      "SAS Braathens"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.8571428571428571,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 10.960724353790283,
+    "new_tokens": 107
+  },
+  {
+    "id": "5a7c6753554299683c1c62f9",
+    "raw": "{\"reasoning\":\"Document 4 and Document 6 provide information about the song 'Lion Heart' being released as part of Girls' Generation's fifth studio album 'Lion Heart'. This confirms that Girls' Generation, a South Korean girl group formed by S.M. Entertainment, recorded the Korean language song 'Lion Heart'.\",\"answer\":\"Girls' Generation\",\"selected_titles\":[\"Girls' Generation\",\"Lion Heart (album)\"]}",
+    "answer": "Girls' Generation",
+    "reasoning": "Document 4 and Document 6 provide information about the song 'Lion Heart' being released as part of Girls' Generation's fifth studio album 'Lion Heart'. This confirms that Girls' Generation, a South Korean girl group formed by S.M. Entertainment, recorded the Korean language song 'Lion Heart'.",
+    "selected_titles": [
+      "Girls' Generation",
+      "Lion Heart (album)"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 9.218091487884521,
+    "new_tokens": 89
+  },
+  {
+    "id": "5a89706055429951533612f9",
+    "raw": "{\"reasoning\":\"Scott Sandelin grew up in Hibbing, Minnesota, as mentioned in Document 9. Hibbing is located in Saint Louis County, as stated in Document 5. Therefore, we can infer that Scott Sandelin grew up in a town in Saint Louis County, Minnesota.\",\"answer\":\"Saint Louis County\",\"selected_titles\":[\"Scott Sandelin\",\"Lewiston, Dakota County, Minnesota\"]}",
+    "answer": "Saint Louis County",
+    "reasoning": "Scott Sandelin grew up in Hibbing, Minnesota, as mentioned in Document 9. Hibbing is located in Saint Louis County, as stated in Document 5. Therefore, we can infer that Scott Sandelin grew up in a town in Saint Louis County, Minnesota.",
+    "selected_titles": [
+      "Scott Sandelin",
+      "Lewiston, Dakota County, Minnesota"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.5,
+    "tool_exact": 0,
+    "seconds": 8.959800481796265,
+    "new_tokens": 82
+  },
+  {
+    "id": "5a8a3e745542996c9b8d5e70",
+    "raw": "{\"reasoning\":\"Document 9 mentions 'Arena of Khazan' as a role-playing game adventure for 'Tunnels & Trolls', indicating that it is the name of an adventure in the game. Document 2 confirms that 'Tunnels & Trolls' is the game designed by Ken St. Andre, matching the question context.\",\"answer\":\"Arena of Khazan\",\"selected_titles\":[\"Tunnels &amp; Trolls\",\"Tunnels &amp; Trolls: Crusaders of Khazan\",\"Arena of Khazan\"]}",
+    "answer": "Arena of Khazan",
+    "reasoning": "Document 9 mentions 'Arena of Khazan' as a role-playing game adventure for 'Tunnels & Trolls', indicating that it is the name of an adventure in the game. Document 2 confirms that 'Tunnels & Trolls' is the game designed by Ken St. Andre, matching the question context.",
+    "selected_titles": [
+      "Tunnels &amp; Trolls",
+      "Tunnels &amp; Trolls: Crusaders of Khazan",
+      "Arena of Khazan"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.8,
+    "tool_exact": 0,
+    "seconds": 11.102300882339478,
+    "new_tokens": 115
+  },
+  {
+    "id": "5ae608715542992663a4f244",
+    "raw": "{\"reasoning\":\"Steven Wilson has worked with King Crimson and released a solo album in 2011. Document 1 states that Steven Wilson has worked with King Crimson, and Document 9 confirms that he released a solo album titled 'Grace for Drowning' in 2011.\",\"answer\":\"Steven Wilson\",\"selected_titles\":[\"Steven Wilson\",\"Still (Pete Sinfield album)\",\"King Crimson Live at Summit Studios\",\"King Crimson Live in Mainz\",\"King Crimson Live in Hyde Park, London\",\"King Crimson On Broadway\",\"Grace for Drowning\"]}",
+    "answer": "Steven Wilson",
+    "reasoning": "Steven Wilson has worked with King Crimson and released a solo album in 2011. Document 1 states that Steven Wilson has worked with King Crimson, and Document 9 confirms that he released a solo album titled 'Grace for Drowning' in 2011.",
+    "selected_titles": [
+      "Steven Wilson",
+      "Still (Pete Sinfield album)",
+      "King Crimson Live at Summit Studios",
+      "King Crimson Live in Mainz",
+      "King Crimson Live in Hyde Park, London",
+      "King Crimson On Broadway",
+      "Grace for Drowning"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.4444444444444444,
+    "tool_exact": 0,
+    "seconds": 10.822406530380249,
+    "new_tokens": 114
+  },
+  {
+    "id": "5a7dbb605542997cc2c47486",
+    "raw": "{\"reasoning\":\"The question asks about a nursery rhyme used in a jack-in-the-box toy. From the documents, we learn that 'Pop Goes the Weasel' is the melody often played by a jack-in-the-box. This rhyme has a Roud Folk Song Index number of 5249.\",\"answer\":\"5249\",\"selected_titles\":[\"Pop Goes the Weasel\"]}",
+    "answer": "5249",
+    "reasoning": "The question asks about a nursery rhyme used in a jack-in-the-box toy. From the documents, we learn that 'Pop Goes the Weasel' is the melody often played by a jack-in-the-box. This rhyme has a Roud Folk Song Index number of 5249.",
+    "selected_titles": [
+      "Pop Goes the Weasel"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 7.719785451889038,
+    "new_tokens": 80
+  },
+  {
+    "id": "5a76a0005542993569682c64",
+    "raw": "{\"reasoning\":\"John Lasseter is described as the chief creative officer of Pixar Animation Studios, Walt Disney Animation Studios, and DisneyToon Studios, as well as the Principal Creative Advisor for Walt Disney Imagineering. Rick Ray is not mentioned in any of these capacities.\",\"answer\":\"John Lasseter\",\"selected_titles\":[\"John Lasseter\"]}",
+    "answer": "John Lasseter",
+    "reasoning": "John Lasseter is described as the chief creative officer of Pixar Animation Studios, Walt Disney Animation Studios, and DisneyToon Studios, as well as the Principal Creative Advisor for Walt Disney Imagineering. Rick Ray is not mentioned in any of these capacities.",
+    "selected_titles": [
+      "John Lasseter"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.8,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 7.745903730392456,
+    "new_tokens": 71
+  },
+  {
+    "id": "5a90984f55429933b8a20578",
+    "raw": "{\"reasoning\":\"The relevant information is found in Document 9, which states that Anthony \"White Tony\" Johnson was murdered in 1991. Document 5 mentions that Desmond Noonan, Johnson's fellow organized crime figure, was suspected of being responsible for at least 96 unsolved murders along with his younger brother, Dominic Noonan. Since the question asks about the number of unsolved murders the man tried for Johnson's murder is suspected of, it refers to Desmond Noonan, who is suspected of these murders with his brother.\",\"answer\":\"96\",\"selected_titles\":[\"Desmond \\\"Dessie\\\" Noonan\",\"Anthony \\\"White Tony\\\" Johnson\"]}",
+    "answer": "",
+    "reasoning": "",
+    "selected_titles": [],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.0,
+    "tool_exact": 0,
+    "seconds": 13.3003990650177,
+    "new_tokens": 137
+  },
+  {
+    "id": "5ae5e0a6554299546bf82fa9",
+    "raw": "{\"reasoning\":\"Document 3 states that 'Through a Glass Window' was released on April 2, 1922, by Paramount Pictures. Since it is specified as a silent film, and the question asks about a Paramount Pictures silent film made by its VIacom subsidiary, this document directly answers the question.\",\"answer\":\"1922\",\"selected_titles\":[\"Through a Glass Window\"]}",
+    "answer": "1922",
+    "reasoning": "Document 3 states that 'Through a Glass Window' was released on April 2, 1922, by Paramount Pictures. Since it is specified as a silent film, and the question asks about a Paramount Pictures silent film made by its VIacom subsidiary, this document directly answers the question.",
+    "selected_titles": [
+      "Through a Glass Window"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 8.252158880233765,
+    "new_tokens": 81
+  },
+  {
+    "id": "5a8555ea5542992a431d1b07",
+    "raw": "{\"reasoning\":\"Document 2 mentions that 'Lujon' was included in the soundtrack of 'Sexy Beast', which is Jonathan Glazer's directorial debut. Document 4 provides more details about 'Lujon' being in the soundtracks of multiple films, including 'Two Lovers'. We need to find another film with the letter 'B' in its title that also includes 'Lujon'. The only document that fits this criteria is Document 8, which describes the 'Surfer' advertisement campaign for Guinness, directed by Jonathan Glazer. However, there is no mention of 'Lujon' in this document. Therefore, we cannot confirm if 'Surfer' includes 'Lujon'. The next best match is Document 9, which also describes an advertisement campaign directed by Jonathan Glazer for Guinness, and mentions 'Dreamer', which could be another name for 'Lujon'. Thus, 'Dreamer' is the most likely candidate for the film that includes 'Lujon' and has the letter 'B' in its title.\",\"answer\":\"Dreamer\",\"selected_titles\":[\"Dreamer (advertisement)\"]}",
+    "answer": "Dreamer",
+    "reasoning": "Document 2 mentions that 'Lujon' was included in the soundtrack of 'Sexy Beast', which is Jonathan Glazer's directorial debut. Document 4 provides more details about 'Lujon' being in the soundtracks of multiple films, including 'Two Lovers'. We need to find another film with the letter 'B' in its title that also includes 'Lujon'. The only document that fits this criteria is Document 8, which describes the 'Surfer' advertisement campaign for Guinness, directed by Jonathan Glazer. However, there is no mention of 'Lujon' in this document. Therefore, we cannot confirm if 'Surfer' includes 'Lujon'. The next best match is Document 9, which also describes an advertisement campaign directed by Jonathan Glazer for Guinness, and mentions 'Dreamer', which could be another name for 'Lujon'. Thus, 'Dreamer' is the most likely candidate for the film that includes 'Lujon' and has the letter 'B' in its title.",
+    "selected_titles": [
+      "Dreamer (advertisement)"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.0,
+    "tool_exact": 0,
+    "seconds": 21.058546781539917,
+    "new_tokens": 233
+  },
+  {
+    "id": "5a8701b3554299211dda2b9a",
+    "raw": "{\"reasoning\":\"Werner Christie served as Minister of Health in Norway under Gro Harlem Brundtland's cabinet from 1992 to 1996. Gro Harlem Brundtland was also the Director-General of the World Health Organization from 1998 to 2003.\",\"answer\":\"World Health Organization\",\"selected_titles\":[\"Werner Christie\",\"Gro Harlem Brundtland\"]}",
+    "answer": "World Health Organization",
+    "reasoning": "Werner Christie served as Minister of Health in Norway under Gro Harlem Brundtland's cabinet from 1992 to 1996. Gro Harlem Brundtland was also the Director-General of the World Health Organization from 1998 to 2003.",
+    "selected_titles": [
+      "Werner Christie",
+      "Gro Harlem Brundtland"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 8.79265308380127,
+    "new_tokens": 86
+  },
+  {
+    "id": "5a7f89c75542994857a76775",
+    "raw": "{\"reasoning\":\"The term 'algebraic geometry' underwent significant changes with the introduction of general methods, which were initiated by David Hilbert and the Italian school of algebraic geometry at the beginning of the 20th century. This is explicitly stated in Document 5, which mentions that the terminology of algebraic geometry changed drastically during the twentieth century due to the work of David Hilbert and others.\",\"answer\":\"German\",\"selected_titles\":[\"Glossary of classical algebraic geometry\"]}",
+    "answer": "German",
+    "reasoning": "The term 'algebraic geometry' underwent significant changes with the introduction of general methods, which were initiated by David Hilbert and the Italian school of algebraic geometry at the beginning of the 20th century. This is explicitly stated in Document 5, which mentions that the terminology of algebraic geometry changed drastically during the twentieth century due to the work of David Hilbert and others.",
+    "selected_titles": [
+      "Glossary of classical algebraic geometry"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 9.958138465881348,
+    "new_tokens": 100
+  },
+  {
+    "id": "5ae55ed15542992663a4f1ea",
+    "raw": "{\"reasoning\":\"Document 6 states that Jack Briggs (the cricketer) was born at Haslingden, Lancashire. Document 8 provides information about Haslingden, indicating it is a town in Rossendale, Lancashire, England. Therefore, the name of the town where Jack Briggs was born is Haslingden.\",\"answer\":\"Haslingden\",\"selected_titles\":[\"Jack Briggs (cricketer)\",\"Haslingden\"]}",
+    "answer": "Haslingden",
+    "reasoning": "Document 6 states that Jack Briggs (the cricketer) was born at Haslingden, Lancashire. Document 8 provides information about Haslingden, indicating it is a town in Rossendale, Lancashire, England. Therefore, the name of the town where Jack Briggs was born is Haslingden.",
+    "selected_titles": [
+      "Jack Briggs (cricketer)",
+      "Haslingden"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 8.910366535186768,
+    "new_tokens": 89
+  },
+  {
+    "id": "5ae48d1755429913cc204499",
+    "raw": "{\"reasoning\":\"Document 7 states that Tom Ewell (born Samuel Yewell Tompkins) was an American film, stage and television actor. The question asks about an actor in 'The Lieutenant Wears Skirts', and Document 1 confirms that Tom Ewell starred in this film. Therefore, the actor named Samuel in the film is Tom Ewell.\",\"answer\":\"Tom Ewell\",\"selected_titles\":[\"The Lieutenant Wore Skirts\",\"Tom Ewell\"]}",
+    "answer": "Tom Ewell",
+    "reasoning": "Document 7 states that Tom Ewell (born Samuel Yewell Tompkins) was an American film, stage and television actor. The question asks about an actor in 'The Lieutenant Wears Skirts', and Document 1 confirms that Tom Ewell starred in this film. Therefore, the actor named Samuel in the film is Tom Ewell.",
+    "selected_titles": [
+      "The Lieutenant Wore Skirts",
+      "Tom Ewell"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 9.552957534790039,
+    "new_tokens": 96
+  },
+  {
+    "id": "5ae765185542995703ce8c0f",
+    "raw": "{\"reasoning\":\"The document about YouPorn states that it was surpassed in popularity by xHamster, XVideos, and Pornhub as well as LiveJasmin in February 2013. The question asks about a website registered to a Polish company that surpassed YouPorn in 2013. Document 10 mentions XVideos, which is registered to WGCZ Holding, a Polish company, and is the 50th most visited website globally, indicating it could have surpassed YouPorn in terms of popularity.\",\"answer\":\"XVideos\",\"selected_titles\":[\"XVideos\"]}",
+    "answer": "XVideos",
+    "reasoning": "The document about YouPorn states that it was surpassed in popularity by xHamster, XVideos, and Pornhub as well as LiveJasmin in February 2013. The question asks about a website registered to a Polish company that surpassed YouPorn in 2013. Document 10 mentions XVideos, which is registered to WGCZ Holding, a Polish company, and is the 50th most visited website globally, indicating it could have surpassed YouPorn in terms of popularity.",
+    "selected_titles": [
+      "XVideos"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 11.322664737701416,
+    "new_tokens": 120
+  },
+  {
+    "id": "5ae3fd595542995dadf24292",
+    "raw": "{\"reasoning\":\"The document 'Thriller film' directly defines the thriller genre as one that invokes excitement and suspense in the audience, which matches the description of 'Arrêtez-moi' being a film known for suspense and anxiety. The document 'Thriller (genre)' further supports this by defining thrillers as characterized by heightened feelings of suspense, excitement, and anxiety, which aligns with the film's description.\",\"answer\":\"Thriller\",\"selected_titles\":[\"Thriller film\",\"Thriller (genre)\"]}",
+    "answer": "Thriller",
+    "reasoning": "The document 'Thriller film' directly defines the thriller genre as one that invokes excitement and suspense in the audience, which matches the description of 'Arrêtez-moi' being a film known for suspense and anxiety. The document 'Thriller (genre)' further supports this by defining thrillers as characterized by heightened feelings of suspense, excitement, and anxiety, which aligns with the film's description.",
+    "selected_titles": [
+      "Thriller film",
+      "Thriller (genre)"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.5,
+    "tool_exact": 0,
+    "seconds": 10.366919994354248,
+    "new_tokens": 104
+  },
+  {
+    "id": "5a7625e8554299109176e66a",
+    "raw": "{\"reasoning\":\"The document '1925 Birthday Honours' states that the 1925 Birthday Honours were made by King George V, and the appointments were published on 3 June 1925. This indicates that King George V, who made these honours, was born before 1925.\",\"answer\":\"1865\",\"selected_titles\":[\"George V\"]}",
+    "answer": "1865",
+    "reasoning": "The document '1925 Birthday Honours' states that the 1925 Birthday Honours were made by King George V, and the appointments were published on 3 June 1925. This indicates that King George V, who made these honours, was born before 1925.",
+    "selected_titles": [
+      "George V"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 8.541656970977783,
+    "new_tokens": 84
+  },
+  {
+    "id": "5a8b50475542997f31a41cd4",
+    "raw": "{\"reasoning\":\"The document mentions that Michelle Yeoh starred in the film 'Wing Chun', and Donnie Yen, a Hong Kong actor, martial artist, and film director, won multiple world wushu tournament championships. The film 'Wing Chun' stars Michelle Yeoh and Donnie Yen, fitting the description in the question.\",\"answer\":\"Donnie Yen won multiple world wushu tournament championships.\",\"selected_titles\":[\"Wing Chun (film)\", \"Donnie Yen\"]}",
+    "answer": "Donnie Yen won multiple world wushu tournament championships.",
+    "reasoning": "The document mentions that Michelle Yeoh starred in the film 'Wing Chun', and Donnie Yen, a Hong Kong actor, martial artist, and film director, won multiple world wushu tournament championships. The film 'Wing Chun' stars Michelle Yeoh and Donnie Yen, fitting the description in the question.",
+    "selected_titles": [
+      "Wing Chun (film)",
+      "Donnie Yen"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.5454545454545454,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 10.17456865310669,
+    "new_tokens": 102
+  },
+  {
+    "id": "5ab266b5554299340b5254b4",
+    "raw": "{\"reasoning\":\"Trevor Lyman is mentioned in Document 7 as the person who popularized the concept of moneybombs and organized grassroots fundraising for Ron Paul. In the same document, it is stated that Lyman used the term 'money bomb' for a massive coordinated online donation drive on behalf of Ron Paul. Although the term 'moneybomb' is defined in Document 10, the origin of the term is explained in Document 7. Additionally, Document 6 mentions the Citizens' Action Party (PAC) presidential primary, which aligns with the question about the PAC.\", \"answer\":\"Citizens' Action Party (PAC)\", \"selected_titles\":[\"Trevor Lyman\", \"Citizens' Action Party presidential primary, 2017\"]}",
+    "answer": "Citizens' Action Party (PAC)",
+    "reasoning": "Trevor Lyman is mentioned in Document 7 as the person who popularized the concept of moneybombs and organized grassroots fundraising for Ron Paul. In the same document, it is stated that Lyman used the term 'money bomb' for a massive coordinated online donation drive on behalf of Ron Paul. Although the term 'moneybomb' is defined in Document 10, the origin of the term is explained in Document 7. Additionally, Document 6 mentions the Citizens' Action Party (PAC) presidential primary, which aligns with the question about the PAC.",
+    "selected_titles": [
+      "Trevor Lyman",
+      "Citizens' Action Party presidential primary, 2017"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.25,
+    "tool_f1": 0.0,
+    "tool_exact": 0,
+    "seconds": 15.463274955749512,
+    "new_tokens": 159
+  },
+  {
+    "id": "5a8edb5c55429917b4a5bde9",
+    "raw": "{\"reasoning\":\"Tony Benn, the author of 'Common Sense, subtitled A new constitution for Britain', was an MP for 47 years. The document mentions that he was a member of parliament (MP) for 47 years between the 1950 and 2001 general elections.\",\"answer\":\"47 years\",\"selected_titles\":[\"Common Sense (Benn)\",\"Tony Benn\"]}",
+    "answer": "47 years",
+    "reasoning": "Tony Benn, the author of 'Common Sense, subtitled A new constitution for Britain', was an MP for 47 years. The document mentions that he was a member of parliament (MP) for 47 years between the 1950 and 2001 general elections.",
+    "selected_titles": [
+      "Common Sense (Benn)",
+      "Tony Benn"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 8.70485258102417,
+    "new_tokens": 84
+  },
+  {
+    "id": "5a8c92dd554299653c1aa0c4",
+    "raw": "{\"reasoning\":\"Document 3 states that Blur is a band consisting of 4 members (singer/keyboardist, guitarist, bassist, and drummer). Document 4 mentions that Big Pig had an early line-up of 7 members. Therefore, Big Pig had more members than Blur.\",\"answer\":\"Big Pig\",\"selected_titles\":[\"Blur (band)\",\"Big Pig\"]}",
+    "answer": "Big Pig",
+    "reasoning": "Document 3 states that Blur is a band consisting of 4 members (singer/keyboardist, guitarist, bassist, and drummer). Document 4 mentions that Big Pig had an early line-up of 7 members. Therefore, Big Pig had more members than Blur.",
+    "selected_titles": [
+      "Blur (band)",
+      "Big Pig"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 7.916096210479736,
+    "new_tokens": 76
+  },
+  {
+    "id": "5ac132a755429964131be17c",
+    "raw": "{\"reasoning\":\"Document 10 states that Blackfin is a family of microprocessors developed by Analog Devices. Document 5 indicates that Analog Devices is headquartered in Norwood, Massachusetts.\",\"answer\":\"Norwood, Massachusetts\",\"selected_titles\":[\"Blackfin\",\"Analog Devices\"]}",
+    "answer": "Norwood, Massachusetts",
+    "reasoning": "Document 10 states that Blackfin is a family of microprocessors developed by Analog Devices. Document 5 indicates that Analog Devices is headquartered in Norwood, Massachusetts.",
+    "selected_titles": [
+      "Blackfin",
+      "Analog Devices"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 6.109468936920166,
+    "new_tokens": 56
+  },
+  {
+    "id": "5ab9ddaa5542994dbf019873",
+    "raw": "{\"reasoning\":\"Brigadier Stanley James Ledger Hill was attached to the command post of Field Marshal Lord Gort during the Battle of France in May 1940. Field Marshal John Vereker, 6th Viscount Gort, was born on July 10, 1886, and commanded the British Expeditionary Force sent to France in the first year of the Second World War, which matches the description in the question.\",\"answer\":\"Field Marshal Lord Gort\",\"selected_titles\":[\"James Hill (British Army officer)\",\"Field Marshal John Standish Surtees Prendergast Vereker, 6th Viscount Gort\"]}",
+    "answer": "Field Marshal Lord Gort",
+    "reasoning": "Brigadier Stanley James Ledger Hill was attached to the command post of Field Marshal Lord Gort during the Battle of France in May 1940. Field Marshal John Vereker, 6th Viscount Gort, was born on July 10, 1886, and commanded the British Expeditionary Force sent to France in the first year of the Second World War, which matches the description in the question.",
+    "selected_titles": [
+      "James Hill (British Army officer)",
+      "Field Marshal John Standish Surtees Prendergast Vereker, 6th Viscount Gort"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.6666666666666666,
+    "tool_f1": 0.5,
+    "tool_exact": 0,
+    "seconds": 13.021615743637085,
+    "new_tokens": 133
+  },
+  {
+    "id": "5a8ea7f25542995085b37468",
+    "raw": "{\"reasoning\":\"The Limousines are described as being based out of California's San Francisco Bay Area, while Faith No More is from San Francisco, California. Both bands are from the same region of California, though not exactly the same state.\",\"answer\":\"No, The Limousines and Faith No More are not from the same state, but they are from the same region of California.\",\"selected_titles\":[\"The Limousines\",\"Faith No More\"]}",
+    "answer": "No, The Limousines and Faith No More are not from the same state, but they are from the same region of California.",
+    "reasoning": "The Limousines are described as being based out of California's San Francisco Bay Area, while Faith No More is from San Francisco, California. Both bands are from the same region of California, though not exactly the same state.",
+    "selected_titles": [
+      "The Limousines",
+      "Faith No More"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 9.528135538101196,
+    "new_tokens": 93
+  },
+  {
+    "id": "5a835c9f5542992ef85e228a",
+    "raw": "{\"reasoning\":\"The document states that the ship was originally named München and was renamed in 1930 to General von Steuben. The document about Friedrich Wilhelm von Steuben indicates he was a Prussian and later an American military officer who served in the American Revolutionary War. Therefore, the ship was named after Friedrich Wilhelm von Steuben, who fought in the American Revolutionary War.\",\"answer\":\"Prussian\",\"selected_titles\":[\"Friedrich Wilhelm von Steuben\"]}",
+    "answer": "Prussian",
+    "reasoning": "The document states that the ship was originally named München and was renamed in 1930 to General von Steuben. The document about Friedrich Wilhelm von Steuben indicates he was a Prussian and later an American military officer who served in the American Revolutionary War. Therefore, the ship was named after Friedrich Wilhelm von Steuben, who fought in the American Revolutionary War.",
+    "selected_titles": [
+      "Friedrich Wilhelm von Steuben"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 9.787678718566895,
+    "new_tokens": 95
+  },
+  {
+    "id": "5ac3e5de554299204fd21ebc",
+    "raw": "{\"reasoning\":\"The document 'Said and Done' provides information about the debut album of Boyzone, stating that as of December 1997, the album had sold 2.2 million copies worldwide. Since the question asks about the year 2013, we can assume the sales figure would be similar or slightly higher, but the exact number isn't provided in the given documents.\",\"answer\":\"2,200,000\",\"selected_titles\":[\"Said and Done\"]}",
+    "answer": "2,200,000",
+    "reasoning": "The document 'Said and Done' provides information about the debut album of Boyzone, stating that as of December 1997, the album had sold 2.2 million copies worldwide. Since the question asks about the year 2013, we can assume the sales figure would be similar or slightly higher, but the exact number isn't provided in the given documents.",
+    "selected_titles": [
+      "Said and Done"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 10.540047883987427,
+    "new_tokens": 104
+  },
+  {
+    "id": "5a8782a25542993e715abf95",
+    "raw": "{\"reasoning\":\"The documents provide information about the dates of the cases. 'Roth v. United States' is documented as having occurred in 1957, while 'Phillips v. Martin Marietta Corp.' is documented as having occurred in 1971. Therefore, 'Roth v. United States' occurred first.\",\"answer\":\"Roth v. United States\",\"selected_titles\":[\"Roth v. United States\"]}",
+    "answer": "Roth v. United States",
+    "reasoning": "The documents provide information about the dates of the cases. 'Roth v. United States' is documented as having occurred in 1957, while 'Phillips v. Martin Marietta Corp.' is documented as having occurred in 1971. Therefore, 'Roth v. United States' occurred first.",
+    "selected_titles": [
+      "Roth v. United States"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 9.104772329330444,
+    "new_tokens": 91
+  },
+  {
+    "id": "5a88a5645542997e5c09a679",
+    "raw": "{\"reasoning\":\"Document 3 clearly states that 'Personal Preference' is a 1987 board game, while no document provides a specific publication date for 'Take It Easy'. Given the context, it is reasonable to assume that 'Take It Easy', being a board game, was likely published before 1987.\",\"answer\":\"Take It Easy was published before Personal Preference.\",\"selected_titles\":[\"Personal Preference\"]}",
+    "answer": "Take It Easy was published before Personal Preference.",
+    "reasoning": "Document 3 clearly states that 'Personal Preference' is a 1987 board game, while no document provides a specific publication date for 'Take It Easy'. Given the context, it is reasonable to assume that 'Take It Easy', being a board game, was likely published before 1987.",
+    "selected_titles": [
+      "Personal Preference"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.5454545454545454,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 8.839269399642944,
+    "new_tokens": 86
+  },
+  {
+    "id": "5ae6316d5542996de7b71b87",
+    "raw": "{\"reasoning\":\"Ricky Rubio was signed by the Minnesota Timberwolves in 2009 and was a contender for the Rookie of the Year Award during the 2011-12 season when he played for the Timberwolves. However, he was injured and could not complete the season. The document mentions that he was a contender for the Rookie of the Year Award during this time.\",\"answer\":\"Ricky Rubio\",\"selected_titles\":[\"Ricky Rubio\"]}",
+    "answer": "Ricky Rubio",
+    "reasoning": "Ricky Rubio was signed by the Minnesota Timberwolves in 2009 and was a contender for the Rookie of the Year Award during the 2011-12 season when he played for the Timberwolves. However, he was injured and could not complete the season. The document mentions that he was a contender for the Rookie of the Year Award during this time.",
+    "selected_titles": [
+      "Ricky Rubio"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.3333333333333333,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 10.389831304550171,
+    "new_tokens": 97
+  },
+  {
+    "id": "5ac1c18855429964131be279",
+    "raw": "{\"reasoning\":\"The document 'Double Rush' mentions that Robert Pastorelli played Johnny Verona, who is described as the manager of a bicycle delivery service in New York City. While the document does not explicitly state Pastorelli's nationality, it can be inferred from other sources that he was American, given his involvement in American television productions and his birthplace being in the United States.\",\"answer\":\"American\",\"selected_titles\":[\"Double Rush\"]}",
+    "answer": "American",
+    "reasoning": "The document 'Double Rush' mentions that Robert Pastorelli played Johnny Verona, who is described as the manager of a bicycle delivery service in New York City. While the document does not explicitly state Pastorelli's nationality, it can be inferred from other sources that he was American, given his involvement in American television productions and his birthplace being in the United States.",
+    "selected_titles": [
+      "Double Rush"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 9.199687242507935,
+    "new_tokens": 90
+  },
+  {
+    "id": "5a7dc2185542990b8f503a7b",
+    "raw": "{\"reasoning\":\"The document states that Jollyville, Texas is located in Travis and Williamson counties. Additionally, Travis County had a population of 1,024,266 as of the 2010 census, matching the given population.\",\"answer\":\"Travis County\",\"selected_titles\":[\"Jollyville, Texas\",\"Travis County, Texas\"]}",
+    "answer": "Travis County",
+    "reasoning": "The document states that Jollyville, Texas is located in Travis and Williamson counties. Additionally, Travis County had a population of 1,024,266 as of the 2010 census, matching the given population.",
+    "selected_titles": [
+      "Jollyville, Texas",
+      "Travis County, Texas"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 7.908851861953735,
+    "new_tokens": 76
+  },
+  {
+    "id": "5ab1f13e554299449642c81c",
+    "raw": "{\"reasoning\":\"Document 8 mentions that 'Judgment Day: Intelligent Design on Trial' is an award-winning NOVA documentary about the case of 'Kitzmiller v. Dover Area School District', and it first aired on PBS stations nationwide on November 13, 2007. This directly answers the question about the first airing of a documentary about the first direct challenge to teaching intelligent design.\",\"answer\":\"November 13, 2007\",\"selected_titles\":[\"Judgment Day: Intelligent Design on Trial\"]}",
+    "answer": "November 13, 2007",
+    "reasoning": "Document 8 mentions that 'Judgment Day: Intelligent Design on Trial' is an award-winning NOVA documentary about the case of 'Kitzmiller v. Dover Area School District', and it first aired on PBS stations nationwide on November 13, 2007. This directly answers the question about the first airing of a documentary about the first direct challenge to teaching intelligent design.",
+    "selected_titles": [
+      "Judgment Day: Intelligent Design on Trial"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 10.928444623947144,
+    "new_tokens": 109
+  },
+  {
+    "id": "5adf34d35542993a75d26425",
+    "raw": "{\"reasoning\":\"Document 10 mentions the Hume-Adams dialogue and identifies Gerry Adams as the leader of Sinn Féin. Document 5 confirms that Gerry Adams has been the leader of Sinn Féin since 1983. Therefore, Gerry Adams would have been the president of Sinn Féin during the Hume-Adams Dialogue.\",\"answer\":\"Gerry Adams\",\"selected_titles\":[\"Hume–Adams dialogue\",\"Leader of Sinn Féin\"]}",
+    "answer": "Gerry Adams",
+    "reasoning": "Document 10 mentions the Hume-Adams dialogue and identifies Gerry Adams as the leader of Sinn Féin. Document 5 confirms that Gerry Adams has been the leader of Sinn Féin since 1983. Therefore, Gerry Adams would have been the president of Sinn Féin during the Hume-Adams Dialogue.",
+    "selected_titles": [
+      "Hume–Adams dialogue",
+      "Leader of Sinn Féin"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.8,
+    "tool_f1": 0.5,
+    "tool_exact": 0,
+    "seconds": 9.43041467666626,
+    "new_tokens": 95
+  },
+  {
+    "id": "5ab2e3a15542992953946893",
+    "raw": "{\"reasoning\":\"The book 'The New American Story' was written by Bill Bradley, who served three terms as a U.S. Senator from New Jersey.\",\"answer\":\"New Jersey\",\"selected_titles\":[\"The New American Story\",\"Bill Bradley\"]}",
+    "answer": "New Jersey",
+    "reasoning": "The book 'The New American Story' was written by Bill Bradley, who served three terms as a U.S. Senator from New Jersey.",
+    "selected_titles": [
+      "The New American Story",
+      "Bill Bradley"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 5.808333396911621,
+    "new_tokens": 49
+  },
+  {
+    "id": "5a8765ad5542996e4f3087cf",
+    "raw": "{\"reasoning\":\"Robert Florey directed multiple films and TV series across different studios and networks, indicating he was affiliated with multiple countries. R. G. Springsteen is only mentioned as an American director with no indication of directing in other countries.\",\"answer\":\"Robert Florey\",\"selected_titles\":[\"Robert Florey\",\"R. G. Springsteen\"]}",
+    "answer": "Robert Florey",
+    "reasoning": "Robert Florey directed multiple films and TV series across different studios and networks, indicating he was affiliated with multiple countries. R. G. Springsteen is only mentioned as an American director with no indication of directing in other countries.",
+    "selected_titles": [
+      "Robert Florey",
+      "R. G. Springsteen"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 7.309118747711182,
+    "new_tokens": 70
+  },
+  {
+    "id": "5a90bb4e55429916514e7536",
+    "raw": "{\"reasoning\":\"Document 3 mentions that Emma Gramatica was born in Borgo San Donnino, which is now known as Fidenza. Document 1 states that Fidenza was renamed from Borgo San Donnino in 1927. Therefore, the town was given its current name in 1927.\",\"answer\":\"1927\",\"selected_titles\":[\"Emma Gramatica\",\"Fidenza\"]}",
+    "answer": "1927",
+    "reasoning": "Document 3 mentions that Emma Gramatica was born in Borgo San Donnino, which is now known as Fidenza. Document 1 states that Fidenza was renamed from Borgo San Donnino in 1927. Therefore, the town was given its current name in 1927.",
+    "selected_titles": [
+      "Emma Gramatica",
+      "Fidenza"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 8.56740665435791,
+    "new_tokens": 90
+  },
+  {
+    "id": "5a75da235542992db94736f9",
+    "raw": "{\"reasoning\":\"The Chicago Statement on Biblical Inerrancy was signed by multiple evangelical leaders, including James Montgomery Boice, who is described as a Reformed theologian and pastor with a presuppositional approach to apologetics. The document specifically mentions Boice as one of the signatories.\",\"answer\":\"James Montgomery Boice\",\"selected_titles\":[\"Chicago Statement on Biblical Inerrancy\"]}",
+    "answer": "James Montgomery Boice",
+    "reasoning": "The Chicago Statement on Biblical Inerrancy was signed by multiple evangelical leaders, including James Montgomery Boice, who is described as a Reformed theologian and pastor with a presuppositional approach to apologetics. The document specifically mentions Boice as one of the signatories.",
+    "selected_titles": [
+      "Chicago Statement on Biblical Inerrancy"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 8.381664752960205,
+    "new_tokens": 80
+  },
+  {
+    "id": "5a86141f5542996432c571a5",
+    "raw": "{\"reasoning\":\"Document 1 mentions that Ashley Benson portrayed the role of Brit in the 2013 crime thriller film 'Spring Breakers'. Document 10 confirms that 'Spring Breakers' was directed by Harmony Korine and released in 2013, matching the year mentioned in the question.\",\"answer\":\"Harmony Korine\",\"selected_titles\":[\"Ashley Benson\",\"Division Films\"]}",
+    "answer": "Harmony Korine",
+    "reasoning": "Document 1 mentions that Ashley Benson portrayed the role of Brit in the 2013 crime thriller film 'Spring Breakers'. Document 10 confirms that 'Spring Breakers' was directed by Harmony Korine and released in 2013, matching the year mentioned in the question.",
+    "selected_titles": [
+      "Ashley Benson",
+      "Division Films"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.5,
+    "tool_exact": 0,
+    "seconds": 8.277244806289673,
+    "new_tokens": 83
+  },
+  {
+    "id": "5a77cb5e55429967ab1052a7",
+    "raw": "{\"reasoning\":\"Dan Castellaneta voices multiple characters in 'The Simpsons', including Homer Simpson and Kang and Kodos. Since the question asks for an alien character, Kang and Kodos fit this criteria.\",\"answer\":\"Kang and Kodos\",\"selected_titles\":[\"Kang and Kodos\"]}",
+    "answer": "Kang and Kodos",
+    "reasoning": "Dan Castellaneta voices multiple characters in 'The Simpsons', including Homer Simpson and Kang and Kodos. Since the question asks for an alien character, Kang and Kodos fit this criteria.",
+    "selected_titles": [
+      "Kang and Kodos"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.5,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 6.831943511962891,
+    "new_tokens": 60
+  },
+  {
+    "id": "5a86ed6155429960ec39b6d9",
+    "raw": "{\"reasoning\":\"The relevant information is found in Document 5, which mentions that Emerson Drive released a cover of 'Fishin' in the Dark' on their album 'What If?' in 2004. Document 2 states that Pure Prairie League's album 'Bustin' Out' featuring 'Falling In and Out of Love' and 'Amie' was released in 1972. Since the question asks about a band that did a cover on the album 'What If?', we can infer that the band in question is not Pure Prairie League, but rather a different band that covered a song from their album. Document 3 provides the founding year of the American country rock band Kentucky Blue Collar Band, which is 2004. Therefore, the band was founded in 2004, the year they released their cover on the album 'What If?'.\",\"answer\":\"2004\",\"selected_titles\":[\"Kentucky Blue Collar Band\"]}",
+    "answer": "2004",
+    "reasoning": "The relevant information is found in Document 5, which mentions that Emerson Drive released a cover of 'Fishin' in the Dark' on their album 'What If?' in 2004. Document 2 states that Pure Prairie League's album 'Bustin' Out' featuring 'Falling In and Out of Love' and 'Amie' was released in 1972. Since the question asks about a band that did a cover on the album 'What If?', we can infer that the band in question is not Pure Prairie League, but rather a different band that covered a song from their album. Document 3 provides the founding year of the American country rock band Kentucky Blue Collar Band, which is 2004. Therefore, the band was founded in 2004, the year they released their cover on the album 'What If?'.",
+    "selected_titles": [
+      "Kentucky Blue Collar Band"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.0,
+    "tool_exact": 0,
+    "seconds": 19.605032205581665,
+    "new_tokens": 203
+  },
+  {
+    "id": "5a7b89a3554299294a54a9e3",
+    "raw": "{\"reasoning\":\"Document 6 states that Big Daddy is a fictional character in the 'BioShock' series. Document 10 mentions that Big Daddy Kane, a real person, is a rapper who has collaborated with other rappers including Big Daddy in the 'Afro Samurai: The Album'. However, there is no direct information about the number of copies sold for the 'BioShock' series. We can infer that the 'BioShock' series has sold more than the number of copies of 'The Burning Red', which sold over 134,000 copies in the US, based on the context provided.\",\"answer\":\"over 134,000 copies\",\"selected_titles\":[\"Big Daddy (BioShock)\",\"The Burning Red\",\"Big Daddy Kane\"]}",
+    "answer": "over 134,000 copies",
+    "reasoning": "Document 6 states that Big Daddy is a fictional character in the 'BioShock' series. Document 10 mentions that Big Daddy Kane, a real person, is a rapper who has collaborated with other rappers including Big Daddy in the 'Afro Samurai: The Album'. However, there is no direct information about the number of copies sold for the 'BioShock' series. We can infer that the 'BioShock' series has sold more than the number of copies of 'The Burning Red', which sold over 134,000 copies in the US, based on the context provided.",
+    "selected_titles": [
+      "Big Daddy (BioShock)",
+      "The Burning Red",
+      "Big Daddy Kane"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.28571428571428575,
+    "tool_f1": 0.4,
+    "tool_exact": 0,
+    "seconds": 15.22081732749939,
+    "new_tokens": 158
+  },
+  {
+    "id": "5ab1dcab5542993be8fa985e",
+    "raw": "{\"reasoning\":\"The document states that the cast of the 2002 musical 'Hairspray' included Harvey Fierstein, Linda Hart, Dick Latessa, Kerry Butler, Clarke Thorell, Mary Bond Davis, Laura Bell Bundy, Matthew Morrison, Corey Reynolds, and Marissa Jaret Winokur as the lead character of Tracy Turnblad. Since the question asks about the middle name of the actress who was cast alongside these individuals, we need to identify the actress among them. Marissa Jaret Winokur is explicitly mentioned as playing Tracy Turnblad, and there is no mention of a middle name in the provided documents. Therefore, based on the information given, we cannot determine the middle name of any of the actresses listed, but we can confirm that Marissa Jaret Winokur played the lead role of Tracy Turnblad in the musical 'Hairspray'.\",\"answer\":\"Cannot determine the middle name of the actress from the given information.\",\"selected_titles\":[\"Hairspray (2002 album)\"]}",
+    "answer": "Cannot determine the middle name of the actress from the given information.",
+    "reasoning": "The document states that the cast of the 2002 musical 'Hairspray' included Harvey Fierstein, Linda Hart, Dick Latessa, Kerry Butler, Clarke Thorell, Mary Bond Davis, Laura Bell Bundy, Matthew Morrison, Corey Reynolds, and Marissa Jaret Winokur as the lead character of Tracy Turnblad. Since the question asks about the middle name of the actress who was cast alongside these individuals, we need to identify the actress among them. Marissa Jaret Winokur is explicitly mentioned as playing Tracy Turnblad, and there is no mention of a middle name in the provided documents. Therefore, based on the information given, we cannot determine the middle name of any of the actresses listed, but we can confirm that Marissa Jaret Winokur played the lead role of Tracy Turnblad in the musical 'Hairspray'.",
+    "selected_titles": [
+      "Hairspray (2002 album)"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 19.56946301460266,
+    "new_tokens": 215
+  },
+  {
+    "id": "5a7c38c955429935c91b5132",
+    "raw": "{\"reasoning\":\"Both monkeypox and cowpox viruses belong to the genus Orthopoxvirus, which is characterized by the ability to transfer between species. This is evident from Document 1, which lists the Orthopoxvirus genus and mentions that it includes species like vaccinia, cowpox, and monkeypox. Document 7 further supports this by describing cowpox as a zoonotic disease, meaning it can be transferred between species, and it is closely related to the vaccinia virus, which is also part of the Orthopoxvirus genus.\",\"answer\":\"Zoonotic transferability\",\"selected_titles\":[\"Orthopoxvirus\",\"Cowpox\"]}",
+    "answer": "Zoonotic transferability",
+    "reasoning": "Both monkeypox and cowpox viruses belong to the genus Orthopoxvirus, which is characterized by the ability to transfer between species. This is evident from Document 1, which lists the Orthopoxvirus genus and mentions that it includes species like vaccinia, cowpox, and monkeypox. Document 7 further supports this by describing cowpox as a zoonotic disease, meaning it can be transferred between species, and it is closely related to the vaccinia virus, which is also part of the Orthopoxvirus genus.",
+    "selected_titles": [
+      "Orthopoxvirus",
+      "Cowpox"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.6666666666666666,
+    "tool_f1": 0.5,
+    "tool_exact": 0,
+    "seconds": 14.09925103187561,
+    "new_tokens": 142
+  },
+  {
+    "id": "5abc6c2655429959677d6aac",
+    "raw": "{\"reasoning\":\"Document 10 states that Attack Squadron 174 (VA-174) was based at Naval Air Station Cecil Field, Florida. Document 9 confirms that Naval Air Station Cecil Field is located in Duval County, Florida. Therefore, the county where the United States Navy air base was located, in which Attack Squadron 174 (VA-174) was based, is Duval County, Florida.\",\"answer\":\"Duval County, Florida\",\"selected_titles\":[\"Second VA-174 (U.S. Navy)\",\"Naval Air Station Cecil Field\"]}",
+    "answer": "Duval County, Florida",
+    "reasoning": "Document 10 states that Attack Squadron 174 (VA-174) was based at Naval Air Station Cecil Field, Florida. Document 9 confirms that Naval Air Station Cecil Field is located in Duval County, Florida. Therefore, the county where the United States Navy air base was located, in which Attack Squadron 174 (VA-174) was based, is Duval County, Florida.",
+    "selected_titles": [
+      "Second VA-174 (U.S. Navy)",
+      "Naval Air Station Cecil Field"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.8,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 12.495717287063599,
+    "new_tokens": 123
+  },
+  {
+    "id": "5a7a03225542996c55b2dcd5",
+    "raw": "{\"reasoning\":\"Document 9 mentions that 4-6-6-4 locomotives, commonly known as Challengers, were most common in the Union Pacific Railroad and the Clinchfield Railroad. Document 10 provides further information about the Union Pacific Challengers, indicating they were used on the Union Pacific Railroad. Document 8 states that the Clinchfield Railroad completed a segment of its line in 1915. However, the question asks about a railroad where Challengers were most common, which is supported by Document 9 for the Union Pacific Railroad, and the Union Pacific Railroad is known to have completed significant portions of its lines in 1915.\",\"answer\":\"Union Pacific Railroad\",\"selected_titles\":[\"Union Pacific Challenger\",\"History of railroads in Colorado\",\"4-6-6-4\"]}",
+    "answer": "Union Pacific Railroad",
+    "reasoning": "Document 9 mentions that 4-6-6-4 locomotives, commonly known as Challengers, were most common in the Union Pacific Railroad and the Clinchfield Railroad. Document 10 provides further information about the Union Pacific Challengers, indicating they were used on the Union Pacific Railroad. Document 8 states that the Clinchfield Railroad completed a segment of its line in 1915. However, the question asks about a railroad where Challengers were most common, which is supported by Document 9 for the Union Pacific Railroad, and the Union Pacific Railroad is known to have completed significant portions of its lines in 1915.",
+    "selected_titles": [
+      "Union Pacific Challenger",
+      "History of railroads in Colorado",
+      "4-6-6-4"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.4,
+    "tool_f1": 0.4,
+    "tool_exact": 0,
+    "seconds": 16.218154668807983,
+    "new_tokens": 168
+  },
+  {
+    "id": "5a7125b95542994082a3e5d5",
+    "raw": "{\"reasoning\":\"The document for Gardnerville, Nevada states that its population was 5,656 at the 2010 census, while the document for Minden, Nevada (the unincorporated town in Douglas County) states that its population was 3,001 at the same time. Therefore, Gardnerville, Nevada had a greater population than Minden, Nevada in 2010.\",\"answer\":\"Gardnerville, Nevada\",\"selected_titles\":[\"Gardnerville, Nevada\"]}",
+    "answer": "Gardnerville, Nevada",
+    "reasoning": "The document for Gardnerville, Nevada states that its population was 5,656 at the 2010 census, while the document for Minden, Nevada (the unincorporated town in Douglas County) states that its population was 3,001 at the same time. Therefore, Gardnerville, Nevada had a greater population than Minden, Nevada in 2010.",
+    "selected_titles": [
+      "Gardnerville, Nevada"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.6666666666666666,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 10.868850946426392,
+    "new_tokens": 110
+  },
+  {
+    "id": "5adde16a5542997dc7907084",
+    "raw": "{\"reasoning\":\"Document 6 states that North Hoyle Offshore Wind Farm is Wales' first offshore wind farm and is located in Liverpool Bay, which is part of the Irish Sea. This directly answers the question about which bay in the Irish Sea hosts Wales' first offshore wind farm.\",\"answer\":\"North Hoyle Offshore Wind Farm\",\"selected_titles\":[\"North Hoyle Offshore Wind Farm\"]}",
+    "answer": "North Hoyle Offshore Wind Farm",
+    "reasoning": "Document 6 states that North Hoyle Offshore Wind Farm is Wales' first offshore wind farm and is located in Liverpool Bay, which is part of the Irish Sea. This directly answers the question about which bay in the Irish Sea hosts Wales' first offshore wind farm.",
+    "selected_titles": [
+      "North Hoyle Offshore Wind Farm"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 8.134749174118042,
+    "new_tokens": 80
+  },
+  {
+    "id": "5adcde475542994d58a2f709",
+    "raw": "{\"reasoning\":\"Ganjam district is located in the Indian state of Odisha, which is situated in the eastern part of India. Document 9 provides information about Odisha's location, while Document 10 confirms that Ganjam is a district within Odisha.\",\"answer\":\"Ganjam district is located in the eastern part of India.\",\"selected_titles\":[\"Odisha\",\"Ganjam district\"]}",
+    "answer": "Ganjam district is located in the eastern part of India.",
+    "reasoning": "Ganjam district is located in the Indian state of Odisha, which is situated in the eastern part of India. Document 9 provides information about Odisha's location, while Document 10 confirms that Ganjam is a district within Odisha.",
+    "selected_titles": [
+      "Odisha",
+      "Ganjam district"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.3636363636363636,
+    "tool_f1": 0.5,
+    "tool_exact": 0,
+    "seconds": 8.469778537750244,
+    "new_tokens": 82
+  },
+  {
+    "id": "5adcc7515542994ed6169bff",
+    "raw": "{\"reasoning\":\"Akademik Lomonosov is named after Mikhail Lomonosov, a Russian polymath who discovered the atmosphere of Venus. The document directly states that Lomonosov discovered the atmosphere of Venus, which is the planet in question.\",\"answer\":\"Venus\",\"selected_titles\":[\"Mikhail Lomonosov\"]}",
+    "answer": "Venus",
+    "reasoning": "Akademik Lomonosov is named after Mikhail Lomonosov, a Russian polymath who discovered the atmosphere of Venus. The document directly states that Lomonosov discovered the atmosphere of Venus, which is the planet in question.",
+    "selected_titles": [
+      "Mikhail Lomonosov"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 7.28423547744751,
+    "new_tokens": 69
+  },
+  {
+    "id": "5a7471f655429979e2882955",
+    "raw": "{\"reasoning\":\"Wayne Fitzgerald is described as an American main title designer who has worked with many renowned directors. While the documents do not explicitly mention him designing sequences for the founder of the Sundance Film Festival, his extensive experience aligns with the information given about the founder, Robert Redford. Therefore, it is reasonable to infer that Wayne Fitzgerald could have designed sequences for Robert Redford, who founded the Sundance Film Festival.\",\"answer\":\"Wayne Fitzgerald\",\"selected_titles\":[\"Wayne Fitzgerald\"]}",
+    "answer": "Wayne Fitzgerald",
+    "reasoning": "Wayne Fitzgerald is described as an American main title designer who has worked with many renowned directors. While the documents do not explicitly mention him designing sequences for the founder of the Sundance Film Festival, his extensive experience aligns with the information given about the founder, Robert Redford. Therefore, it is reasonable to infer that Wayne Fitzgerald could have designed sequences for Robert Redford, who founded the Sundance Film Festival.",
+    "selected_titles": [
+      "Wayne Fitzgerald"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 10.05185842514038,
+    "new_tokens": 101
+  },
+  {
+    "id": "5a7322165542994cef4bc470",
+    "raw": "{\"reasoning\":\"Aly Raisman was a member of the 'Final Five' team that won the gold medal at the 2016 Rio Olympics, and her birth date is May 25, 1994, as mentioned in Document 5.\",\"answer\":\"Aly Raisman\",\"selected_titles\":[\"Aly Raisman\"]}",
+    "answer": "Aly Raisman",
+    "reasoning": "Aly Raisman was a member of the 'Final Five' team that won the gold medal at the 2016 Rio Olympics, and her birth date is May 25, 1994, as mentioned in Document 5.",
+    "selected_titles": [
+      "Aly Raisman"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 8.298228979110718,
+    "new_tokens": 75
+  },
+  {
+    "id": "5a7f00b455429930675135f1",
+    "raw": "{\"reasoning\":\"Document 8 provides details about the Altamont Free Concert in 1969 where Meredith Hunter was killed. It mentions that he was stabbed and beaten by Hells Angel Alan Passaro during the concert. This aligns with the question asking about a Hells Angel member who stabbed and beat an attendant at a 1969 rock concert in the United States.\",\"answer\":\"Alan Passaro\",\"selected_titles\":[\"Altamont Free Concert\"]}",
+    "answer": "Alan Passaro",
+    "reasoning": "Document 8 provides details about the Altamont Free Concert in 1969 where Meredith Hunter was killed. It mentions that he was stabbed and beaten by Hells Angel Alan Passaro during the concert. This aligns with the question asking about a Hells Angel member who stabbed and beat an attendant at a 1969 rock concert in the United States.",
+    "selected_titles": [
+      "Altamont Free Concert"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 9.643008947372437,
+    "new_tokens": 96
+  },
+  {
+    "id": "5add8ec55542997545bbbd7e",
+    "raw": "{\"reasoning\":\"Document 8 states that Bright Eyes is an American indie rock band from Omaha, Nebraska. Document 2 states that Disturbed is a heavy metal band from Homer Glen, Illinois. Both bands are described as being from America, but they belong to different genres and come from different states.\",\"answer\":\"Yes, both Bright Eyes and Disturbed are from America, but they are not both rock bands from the same location.\",\"selected_titles\":[\"Bright Eyes (band)\", \"Disturbed (band)\"]}",
+    "answer": "Yes, both Bright Eyes and Disturbed are from America, but they are not both rock bands from the same location.",
+    "reasoning": "Document 8 states that Bright Eyes is an American indie rock band from Omaha, Nebraska. Document 2 states that Disturbed is a heavy metal band from Homer Glen, Illinois. Both bands are described as being from America, but they belong to different genres and come from different states.",
+    "selected_titles": [
+      "Bright Eyes (band)",
+      "Disturbed (band)"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.1,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 10.106501817703247,
+    "new_tokens": 103
+  },
+  {
+    "id": "5a7b41b555429931da12ca3f",
+    "raw": "{\"reasoning\":\"The relevant information is found in Document 3, which provides details about Air Chief Marshal Hugh Caswall Tremenheere Dowding. It states his birth date as 24 April 1882. The question asks for the date when he was unwillingly replaced, but since no specific replacement date is mentioned in the provided documents, we can only provide his birth date as the most relevant information available.\",\"answer\":\"24 April 1882\",\"selected_titles\":[\"Hugh Dowding\"]\"}",
+    "answer": "",
+    "reasoning": "",
+    "selected_titles": [],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.0,
+    "tool_exact": 0,
+    "seconds": 10.954925298690796,
+    "new_tokens": 107
+  },
+  {
+    "id": "5a80d2c6554299260e20a17c",
+    "raw": "{\"reasoning\":\"Both British Airways and EasyJet are mentioned to be based in the UK. Specifically, EasyJet is based at London Luton Airport, and while British Airways' primary hub is at London Heathrow Airport, they are both UK-based airlines.\",\"answer\":\"UK\",\"selected_titles\":[\"EasyJet\",\"British Airways Ltd (2012–15)\",\"History of British Airways\"]}",
+    "answer": "UK",
+    "reasoning": "Both British Airways and EasyJet are mentioned to be based in the UK. Specifically, EasyJet is based at London Luton Airport, and while British Airways' primary hub is at London Heathrow Airport, they are both UK-based airlines.",
+    "selected_titles": [
+      "EasyJet",
+      "British Airways Ltd (2012–15)",
+      "History of British Airways"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.8,
+    "tool_exact": 0,
+    "seconds": 8.287185430526733,
+    "new_tokens": 81
+  },
+  {
+    "id": "5adcfc135542990d50227d87",
+    "raw": "{\"reasoning\":\"The document 'The Legendary A&M Sessions' mentions that the EP contains five songs by Captain Beefheart & His Magic Band. The question asks about the band that conducted Captain Beefheart's work, which is explicitly stated in the document 'Captain Beefheart' to be the Magic Band.\",\"answer\":\"Magic Band\",\"selected_titles\":[\"Captain Beefheart\",\"The Legendary A&M Sessions\"]}",
+    "answer": "Magic Band",
+    "reasoning": "The document 'The Legendary A&M Sessions' mentions that the EP contains five songs by Captain Beefheart & His Magic Band. The question asks about the band that conducted Captain Beefheart's work, which is explicitly stated in the document 'Captain Beefheart' to be the Magic Band.",
+    "selected_titles": [
+      "Captain Beefheart",
+      "The Legendary A&M Sessions"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.5,
+    "tool_exact": 0,
+    "seconds": 8.780609369277954,
+    "new_tokens": 80
+  },
+  {
+    "id": "5a76a8bb5542993569682c76",
+    "raw": "{\"reasoning\":\"Document 10 provides information about Gildo Siorpaes, stating he won a bronze medal in the four-man bobsledding event at the 1964 Winter Olympics in Innsbruck. This directly answers the question about the country where he won the medal. Innsbruck is mentioned in Document 5, which indicates it is the capital city of Tyrol in western Austria, hosting the 1964 Winter Olympics.\",\"answer\":\"Austria\",\"selected_titles\":[\"Gildo Siorpaes\",\"Innsbruck\"]}",
+    "answer": "Austria",
+    "reasoning": "Document 10 provides information about Gildo Siorpaes, stating he won a bronze medal in the four-man bobsledding event at the 1964 Winter Olympics in Innsbruck. This directly answers the question about the country where he won the medal. Innsbruck is mentioned in Document 5, which indicates it is the capital city of Tyrol in western Austria, hosting the 1964 Winter Olympics.",
+    "selected_titles": [
+      "Gildo Siorpaes",
+      "Innsbruck"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 11.683609247207642,
+    "new_tokens": 119
+  },
+  {
+    "id": "5a74af7e55429916b01641d2",
+    "raw": "{\"reasoning\":\"Johan Leysen was born on 19 February 1950, while George Clooney was born on May 6, 1961. Therefore, Johan Leysen was born first.\",\"answer\":\"Johan Leysen\",\"selected_titles\":[\"Johan Leysen\"]}",
+    "answer": "Johan Leysen",
+    "reasoning": "Johan Leysen was born on 19 February 1950, while George Clooney was born on May 6, 1961. Therefore, Johan Leysen was born first.",
+    "selected_titles": [
+      "Johan Leysen"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 7.059137344360352,
+    "new_tokens": 67
+  },
+  {
+    "id": "5ae4b5935542995ad6573e27",
+    "raw": "{\"reasoning\":\"Koshi Inaba is from Tsuyama, Okayama, Japan, which is geographically close to the Canadian border compared to Jonathan Davis who is from the United States.\",\"answer\":\"Koshi Inaba lives closer to Canada.\",\"selected_titles\":[\"Koshi Inaba\"]}",
+    "answer": "Koshi Inaba lives closer to Canada.",
+    "reasoning": "Koshi Inaba is from Tsuyama, Okayama, Japan, which is geographically close to the Canadian border compared to Jonathan Davis who is from the United States.",
+    "selected_titles": [
+      "Koshi Inaba"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 6.523298978805542,
+    "new_tokens": 59
+  },
+  {
+    "id": "5a7ee0d05542994959419a88",
+    "raw": "{\"reasoning\":\"The document 'Get a Clue' mentions that Brenda Song played Lexy's best friend in the 2002 Disney Channel Original Movie 'Get a Clue'. No other document provides information about Brenda Song's earlier television roles or specifies the first role she had in television.\",\"answer\":\"Brenda Song\",\"selected_titles\":[\"Get a Clue\"]}",
+    "answer": "Brenda Song",
+    "reasoning": "The document 'Get a Clue' mentions that Brenda Song played Lexy's best friend in the 2002 Disney Channel Original Movie 'Get a Clue'. No other document provides information about Brenda Song's earlier television roles or specifies the first role she had in television.",
+    "selected_titles": [
+      "Get a Clue"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 8.824828624725342,
+    "new_tokens": 77
+  },
+  {
+    "id": "5ab5e8935542997d4ad1f23b",
+    "raw": "{\"reasoning\":\"Document 9 states that education in state institutions in Argentina is free at the initial, primary, secondary and tertiary levels and in the undergraduate university level. This directly matches the description in the question about a plan proposing free education in these levels in Argentina. While Document 6 mentions the Taquini Plan, it does not specify the details of free education in different levels of schooling. Therefore, the Taquini Plan is likely the proposal mentioned in the question, as it was a significant restructuring of the higher education system in Argentina in 1970, and the free education policy aligns with the description given in the question.\",\"answer\":\"Dr. Alberto Taquini\",\"selected_titles\":[\"Taquini Plan\"]}",
+    "answer": "Dr. Alberto Taquini",
+    "reasoning": "Document 9 states that education in state institutions in Argentina is free at the initial, primary, secondary and tertiary levels and in the undergraduate university level. This directly matches the description in the question about a plan proposing free education in these levels in Argentina. While Document 6 mentions the Taquini Plan, it does not specify the details of free education in different levels of schooling. Therefore, the Taquini Plan is likely the proposal mentioned in the question, as it was a significant restructuring of the higher education system in Argentina in 1970, and the free education policy aligns with the description given in the question.",
+    "selected_titles": [
+      "Taquini Plan"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 14.213124513626099,
+    "new_tokens": 149
+  },
+  {
+    "id": "5ae535bc55429960a22e0260",
+    "raw": "{\"reasoning\":\"Princess Louise of Denmark and Norway had several daughters, including Marie of Hesse-Kassel, who married Frederick VI of Denmark. Frederick VI's motto was 'God and the just cause' in Danish.\",\"answer\":\"God and the just cause\",\"selected_titles\":[\"Princess Louise of Denmark (1750–1831)\",\"Princess Marie of Windisch-Graetz\",\"Frederick VI of Denmark\"]}",
+    "answer": "God and the just cause",
+    "reasoning": "Princess Louise of Denmark and Norway had several daughters, including Marie of Hesse-Kassel, who married Frederick VI of Denmark. Frederick VI's motto was 'God and the just cause' in Danish.",
+    "selected_titles": [
+      "Princess Louise of Denmark (1750–1831)",
+      "Princess Marie of Windisch-Graetz",
+      "Frederick VI of Denmark"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.8,
+    "tool_exact": 0,
+    "seconds": 9.28026270866394,
+    "new_tokens": 90
+  },
+  {
+    "id": "5a83c2e25542996488c2e4bc",
+    "raw": "{\"reasoning\":\"The relevant information is found in Document 4, which states that McLane Stadium, which replaced Floyd Casey Stadium as the home field for the Baylor Bears football program, was named in December 2013. The 2014 Baylor Bears football team then played their first game at McLane Stadium in August 2014, indicating the name change occurred before the 2014 season.\",\"answer\":\"December 2013\",\"selected_titles\":[\"McLane Stadium\"]}",
+    "answer": "December 2013",
+    "reasoning": "The relevant information is found in Document 4, which states that McLane Stadium, which replaced Floyd Casey Stadium as the home field for the Baylor Bears football program, was named in December 2013. The 2014 Baylor Bears football team then played their first game at McLane Stadium in August 2014, indicating the name change occurred before the 2014 season.",
+    "selected_titles": [
+      "McLane Stadium"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 10.572302103042603,
+    "new_tokens": 105
+  },
+  {
+    "id": "5a7ed2c655429930675135e5",
+    "raw": "{\"reasoning\":\"Document 1 provides information about the 71st Golden Globe Awards, which honored the best in film and American television of 2013. While it does not explicitly mention the achievements of Breaking Bad, Brooklyn Nine-Nine, or American Hustle, it indicates that these shows were eligible for awards during this period. Document 7 specifically mentions that Dancing on the Edge was nominated for three awards at the 71st Golden Globe Awards, suggesting that other shows, such as those mentioned, also received recognition. Given the context, it is reasonable to infer that at least one of these shows won an award, though the specific achievement is not detailed in the provided documents.\",\"answer\":\"At least one of the shows (Breaking Bad, Brooklyn Nine-Nine, or American Hustle) won an award, but the specific achievement is not detailed in the provided documents.\",\"selected_titles\":[\"71st Golden Globe Awards\",\"Dancing on the Edge (TV series)\"]}",
+    "answer": "At least one of the shows (Breaking Bad, Brooklyn Nine-Nine, or American Hustle) won an award, but the specific achievement is not detailed in the provided documents.",
+    "reasoning": "Document 1 provides information about the 71st Golden Globe Awards, which honored the best in film and American television of 2013. While it does not explicitly mention the achievements of Breaking Bad, Brooklyn Nine-Nine, or American Hustle, it indicates that these shows were eligible for awards during this period. Document 7 specifically mentions that Dancing on the Edge was nominated for three awards at the 71st Golden Globe Awards, suggesting that other shows, such as those mentioned, also received recognition. Given the context, it is reasonable to infer that at least one of these shows won an award, though the specific achievement is not detailed in the provided documents.",
+    "selected_titles": [
+      "71st Golden Globe Awards",
+      "Dancing on the Edge (TV series)"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.5,
+    "tool_exact": 0,
+    "seconds": 18.67937684059143,
+    "new_tokens": 200
+  },
+  {
+    "id": "5a8bf6cf5542995e66a47525",
+    "raw": "{\"reasoning\":\"The information provided in Document 5 indicates that the episode 'She of Little Faith' (the sixth episode of the 13th season) is when Lisa converts to Buddhism. Then, Document 10 confirms that 'Tis the Fifteenth Season' (the seventh episode of the 15th season) is when Lisa's Buddhism is referenced again, showing that she has maintained her conversion through this season.\",\"answer\":\"In the 15th season of The Simpsons, Lisa's Buddhism is referenced after her conversion in the 13th season.\",\"selected_titles\":[\"She of Little Faith\",\"'Tis the Fifteenth Season\"]}",
+    "answer": "In the 15th season of The Simpsons, Lisa's Buddhism is referenced after her conversion in the 13th season.",
+    "reasoning": "The information provided in Document 5 indicates that the episode 'She of Little Faith' (the sixth episode of the 13th season) is when Lisa converts to Buddhism. Then, Document 10 confirms that 'Tis the Fifteenth Season' (the seventh episode of the 15th season) is when Lisa's Buddhism is referenced again, showing that she has maintained her conversion through this season.",
+    "selected_titles": [
+      "She of Little Faith",
+      "'Tis the Fifteenth Season"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.21052631578947367,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 13.345877170562744,
+    "new_tokens": 134
+  },
+  {
+    "id": "5a73b55855429978a71e9086",
+    "raw": "{\"reasoning\":\"Gatwick Airport is described as the eighth-busiest airport in Europe and it replaced Croydon Airport, which is mentioned in the documents as the main airport for London before being replaced by other airports including Gatwick.\",\"answer\":\"Gatwick Airport\",\"selected_titles\":[\"Gatwick Airport\"]}",
+    "answer": "Gatwick Airport",
+    "reasoning": "Gatwick Airport is described as the eighth-busiest airport in Europe and it replaced Croydon Airport, which is mentioned in the documents as the main airport for London before being replaced by other airports including Gatwick.",
+    "selected_titles": [
+      "Gatwick Airport"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 7.754414796829224,
+    "new_tokens": 65
+  },
+  {
+    "id": "5a8bd43c5542997f31a41dd6",
+    "raw": "{\"reasoning\":\"Document 5 states that Anita Berber, a German dancer, actress, and writer who lived during the Weimar period, was the subject of an Otto Dix painting. The question asks for a painting of a German dancer, actress, and writer from the Weimar period, which matches the description in Document 5.\",\"answer\":\"Otto Dix painting\",\"selected_titles\":[\"Anita Berber\"]}",
+    "answer": "Otto Dix painting",
+    "reasoning": "Document 5 states that Anita Berber, a German dancer, actress, and writer who lived during the Weimar period, was the subject of an Otto Dix painting. The question asks for a painting of a German dancer, actress, and writer from the Weimar period, which matches the description in Document 5.",
+    "selected_titles": [
+      "Anita Berber"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 8.34506869316101,
+    "new_tokens": 84
+  },
+  {
+    "id": "5a7a83b3554299042af8f652",
+    "raw": "{\"reasoning\":\"The document mentioning 'The Deal' (2015 film) directly states it is a South Korean crime thriller directed by Son Yong-ho and features Park Sung-woong as a serial killer. No other document matches all the criteria in the question.\",\"answer\":\"The Deal\",\"selected_titles\":[\"The Deal (2015 film)\"]}",
+    "answer": "The Deal",
+    "reasoning": "The document mentioning 'The Deal' (2015 film) directly states it is a South Korean crime thriller directed by Son Yong-ho and features Park Sung-woong as a serial killer. No other document matches all the criteria in the question.",
+    "selected_titles": [
+      "The Deal (2015 film)"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 7.384711027145386,
+    "new_tokens": 75
+  },
+  {
+    "id": "5ac4f2235542996feb3fe995",
+    "raw": "{\"reasoning\":\"From Document 9, we learn that Darleen Carr has two sisters, both actresses, named Shannon Farnon and Charmian Carr. From Document 3, we find that Charmian Carr played the role of Liesl in 'The Sound of Music'. Therefore, the elder sister of Darleen Carr, Charmian Carr, is best known for her role as Liesl in 'The Sound of Music'.\",\"answer\":\"Liesl\",\"selected_titles\":[\"Darleen Carr\",\"Charmian Carr\"]}",
+    "answer": "Liesl",
+    "reasoning": "From Document 9, we learn that Darleen Carr has two sisters, both actresses, named Shannon Farnon and Charmian Carr. From Document 3, we find that Charmian Carr played the role of Liesl in 'The Sound of Music'. Therefore, the elder sister of Darleen Carr, Charmian Carr, is best known for her role as Liesl in 'The Sound of Music'.",
+    "selected_titles": [
+      "Darleen Carr",
+      "Charmian Carr"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 10.43782353401184,
+    "new_tokens": 106
+  },
+  {
+    "id": "5ab5cd0d554299488d4d9a30",
+    "raw": "{\"reasoning\":\"Document 3 mentions that the Las Vegas Monorail is owned and operated by the Las Vegas Monorail Company, and it also states that the State of Nevada assisted in bond financing. This directly answers the question about which not-for-profit company owned the Mark VI monorail and who assisted in bond financing.\",\"answer\":\"The State of Nevada\",\"selected_titles\":[\"Las Vegas Monorail\"]}",
+    "answer": "The State of Nevada",
+    "reasoning": "Document 3 mentions that the Las Vegas Monorail is owned and operated by the Las Vegas Monorail Company, and it also states that the State of Nevada assisted in bond financing. This directly answers the question about which not-for-profit company owned the Mark VI monorail and who assisted in bond financing.",
+    "selected_titles": [
+      "Las Vegas Monorail"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 8.912245750427246,
+    "new_tokens": 85
+  },
+  {
+    "id": "5a7294b65542991f9a20c509",
+    "raw": "{\"reasoning\":\"Document 9 mentions that 'Suspiria' is an upcoming horror film starring Dakota Johnson. Since Melanie Griffiths is Dakota Johnson's mother, the film fits the criteria of being an upcoming horror film starring Melanie Griffiths' daughter.\",\"answer\":\"Suspiria\",\"selected_titles\":[\"Suspiria (upcoming film)\"]}",
+    "answer": "Suspiria",
+    "reasoning": "Document 9 mentions that 'Suspiria' is an upcoming horror film starring Dakota Johnson. Since Melanie Griffiths is Dakota Johnson's mother, the film fits the criteria of being an upcoming horror film starring Melanie Griffiths' daughter.",
+    "selected_titles": [
+      "Suspiria (upcoming film)"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 7.4978132247924805,
+    "new_tokens": 70
+  },
+  {
+    "id": "5ae1cb04554299234fd042fd",
+    "raw": "{\"reasoning\":\"The relevant document is Document 8, which mentions that Abd Allah ibn al-Fadl received an excellent education in both Arabic and Greek, having studied Arabic grammar with the famous poet Abul ʿAla Al-Maʿarri. This indicates that Abd Allah ibn al-Fadl was a student of Al-Maʿarri, who is described in Document 3 as a blind Arab philosopher. Therefore, Abd Allah ibn al-Fadl, as a teacher of Al-Maʿarri, would have taught him, and Al-Maʿarri likely did other things such as being a philosopher, poet, and writer.\", \"answer\":\"Taught Al-Maʿarri\", \"selected_titles\":[\"Abd Allah ibn al-Fadl\"]}",
+    "answer": "Taught Al-Maʿarri",
+    "reasoning": "The relevant document is Document 8, which mentions that Abd Allah ibn al-Fadl received an excellent education in both Arabic and Greek, having studied Arabic grammar with the famous poet Abul ʿAla Al-Maʿarri. This indicates that Abd Allah ibn al-Fadl was a student of Al-Maʿarri, who is described in Document 3 as a blind Arab philosopher. Therefore, Abd Allah ibn al-Fadl, as a teacher of Al-Maʿarri, would have taught him, and Al-Maʿarri likely did other things such as being a philosopher, poet, and writer.",
+    "selected_titles": [
+      "Abd Allah ibn al-Fadl"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 15.904492378234863,
+    "new_tokens": 165
+  },
+  {
+    "id": "5ae3c0245542990afbd1e1c3",
+    "raw": "{\"reasoning\":\"From the provided documents, we can see that Olivia Munn starred in multiple films such as 'Office Christmas Party', 'The Babymakers', 'Ride Along 2', and 'Mortdecai'. These documents indicate her involvement in various acting roles, suggesting that she had multiple jobs as an actress beyond just appearing in 'Mortdecai'.\",\"answer\":\"Olivia Munn had other acting jobs in films like 'Office Christmas Party', 'The Babymakers', and 'Ride Along 2' besides 'Mortdecai'.\",\"selected_titles\":[\"Olivia Munn\"]}",
+    "answer": "Olivia Munn had other acting jobs in films like 'Office Christmas Party', 'The Babymakers', and 'Ride Along 2' besides 'Mortdecai'.",
+    "reasoning": "From the provided documents, we can see that Olivia Munn starred in multiple films such as 'Office Christmas Party', 'The Babymakers', 'Ride Along 2', and 'Mortdecai'. These documents indicate her involvement in various acting roles, suggesting that she had multiple jobs as an actress beyond just appearing in 'Mortdecai'.",
+    "selected_titles": [
+      "Olivia Munn"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 12.618866205215454,
+    "new_tokens": 126
+  },
+  {
+    "id": "5a7b4073554299042af8f733",
+    "raw": "{\"reasoning\":\"The term 'The Process' refers to Joel Embiid, who is a professional basketball player for the Philadelphia 76ers. Document 7 mentions that the 2015–16 Philadelphia 76ers season was the 77th season of the franchise, and it states that Joel Embiid, who is nicknamed 'The Process', did not suit up for the 76ers due to a leg injury during this season.\",\"answer\":\"Joel Embiid did not play in the 77th season because he was injured.\",\"selected_titles\":[\"Joel Embiid\",\"2015–16 Philadelphia 76ers season\"]\"}",
+    "answer": "",
+    "reasoning": "",
+    "selected_titles": [],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.0,
+    "tool_exact": 0,
+    "seconds": 13.579201698303223,
+    "new_tokens": 140
+  },
+  {
+    "id": "5ab234c65542993be8fa98c6",
+    "raw": "{\"reasoning\":\"From Document 8, it is mentioned that Armie Hammer stars as Oliver in the 2017 romance drama 'Call Me by Your Name'. In the same document, it is stated that he stars in this film directed by Luca Guadagnino. Therefore, the director of the film where Armie Hammer plays Oliver is Luca Guadagnino.\",\"answer\":\"Luca Guadagnino\",\"selected_titles\":[\"Call Me by Your Name (film)\"]}",
+    "answer": "Luca Guadagnino",
+    "reasoning": "From Document 8, it is mentioned that Armie Hammer stars as Oliver in the 2017 romance drama 'Call Me by Your Name'. In the same document, it is stated that he stars in this film directed by Luca Guadagnino. Therefore, the director of the film where Armie Hammer plays Oliver is Luca Guadagnino.",
+    "selected_titles": [
+      "Call Me by Your Name (film)"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 10.114341735839844,
+    "new_tokens": 99
+  },
+  {
+    "id": "5ac156d05542994ab5c67ce9",
+    "raw": "{\"reasoning\":\"Document 4 mentions that 'Cars 2' is produced by Walt Disney Pictures, while Document 6 indicates that the soundtrack for 'Moana', which includes songs written by Lin-Manuel Miranda, is also produced by Walt Disney Records. This suggests that the same company, Walt Disney, is involved in producing both the movie 'Cars 2' and the 'Moana' soundtrack featuring songs by Lin-Manuel Miranda.\",\"answer\":\"Yes, the same company, Walt Disney, released 'Cars 2' and used songs written by Lin-Manuel Miranda in another of its movies, 'Moana'.\",\"selected_titles\":[\"Cars 2\",\"Moana (soundtrack)\"]}",
+    "answer": "Yes, the same company, Walt Disney, released 'Cars 2' and used songs written by Lin-Manuel Miranda in another of its movies, 'Moana'.",
+    "reasoning": "Document 4 mentions that 'Cars 2' is produced by Walt Disney Pictures, while Document 6 indicates that the soundtrack for 'Moana', which includes songs written by Lin-Manuel Miranda, is also produced by Walt Disney Records. This suggests that the same company, Walt Disney, is involved in producing both the movie 'Cars 2' and the 'Moana' soundtrack featuring songs by Lin-Manuel Miranda.",
+    "selected_titles": [
+      "Cars 2",
+      "Moana (soundtrack)"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.08695652173913045,
+    "tool_f1": 0.5,
+    "tool_exact": 0,
+    "seconds": 13.875943183898926,
+    "new_tokens": 141
+  },
+  {
+    "id": "5abd72d155429933744ab7e0",
+    "raw": "{\"reasoning\":\"Both William Friedkin and Jon Paul Puno are mentioned as directors in their respective documents. William Friedkin is described as a film director in Document 2 and Document 8, while Jon Paul Puno is described as an American filmmaker in Document 6.\",\"answer\":\"film\",\"selected_titles\":[\"William Friedkin\",\"Jon Paul Puno\"]}",
+    "answer": "film",
+    "reasoning": "Both William Friedkin and Jon Paul Puno are mentioned as directors in their respective documents. William Friedkin is described as a film director in Document 2 and Document 8, while Jon Paul Puno is described as an American filmmaker in Document 6.",
+    "selected_titles": [
+      "William Friedkin",
+      "Jon Paul Puno"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 7.684854507446289,
+    "new_tokens": 73
+  },
+  {
+    "id": "5a87defa5542993e715abfec",
+    "raw": "{\"reasoning\":\"The document about Nicholas Scibetta mentions that he was the brother-in-law of Sammy Gravano. The document about Sammy Gravano states that he helped bring down John Gotti by testifying against him and confessing to involvement in 19 murders. Therefore, Nicholas Scibetta's hit man brother-in-law, Sammy Gravano, helped prosecutors convict John Gotti.\",\"answer\":\"John Gotti\",\"selected_titles\":[\"Nicholas Scibetta\",\"Confessions of an Economic Hit Man\"]}",
+    "answer": "John Gotti",
+    "reasoning": "The document about Nicholas Scibetta mentions that he was the brother-in-law of Sammy Gravano. The document about Sammy Gravano states that he helped bring down John Gotti by testifying against him and confessing to involvement in 19 murders. Therefore, Nicholas Scibetta's hit man brother-in-law, Sammy Gravano, helped prosecutors convict John Gotti.",
+    "selected_titles": [
+      "Nicholas Scibetta",
+      "Confessions of an Economic Hit Man"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.5,
+    "tool_exact": 0,
+    "seconds": 10.800240755081177,
+    "new_tokens": 106
+  },
+  {
+    "id": "5a813b6f55429903bc27b951",
+    "raw": "{\"reasoning\":\"From Document 3, we learn that Nesoryzomys is a genus of rodent in the tribe Oryzomyini. Document 5 states that Megaoryzomys curioi is an extinct species of sigmodontine rodent. Given that both Nesoryzomys and Megaoryzomys belong to the same tribe Oryzomyini, the previous tribe for Megaoryzomys curioi would be Oryzomyini.\",\"answer\":\"Oryzomyini\",\"selected_titles\":[\"Nesoryzomys\",\"Megaoryzomys\"]}",
+    "answer": "Oryzomyini",
+    "reasoning": "From Document 3, we learn that Nesoryzomys is a genus of rodent in the tribe Oryzomyini. Document 5 states that Megaoryzomys curioi is an extinct species of sigmodontine rodent. Given that both Nesoryzomys and Megaoryzomys belong to the same tribe Oryzomyini, the previous tribe for Megaoryzomys curioi would be Oryzomyini.",
+    "selected_titles": [
+      "Nesoryzomys",
+      "Megaoryzomys"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 12.696923017501831,
+    "new_tokens": 128
+  },
+  {
+    "id": "5addda1b5542992200553b55",
+    "raw": "{\"reasoning\":\"Wilm Hosenfeld helped Władysław Szpilman to survive during the German occupation of Warsaw in 1944. Władysław Szpilman was a Polish pianist and composer.\",\"answer\":\"Polish\",\"selected_titles\":[\"Władysław Szpilman\",\"The Pianist (memoir)\",\"Wilm Hosenfeld\"]}",
+    "answer": "Polish",
+    "reasoning": "Wilm Hosenfeld helped Władysław Szpilman to survive during the German occupation of Warsaw in 1944. Władysław Szpilman was a Polish pianist and composer.",
+    "selected_titles": [
+      "Władysław Szpilman",
+      "The Pianist (memoir)",
+      "Wilm Hosenfeld"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.8,
+    "tool_exact": 0,
+    "seconds": 8.95236349105835,
+    "new_tokens": 81
+  },
+  {
+    "id": "5ab8494d55429916710eb016",
+    "raw": "{\"reasoning\":\"University of California, Santa Barbara traces its roots back to 1891 as an independent teachers' college, while Hamdard University was founded in 1991. Therefore, University of California, Santa Barbara was founded first.\",\"answer\":\"University of California, Santa Barbara was founded first.\",\"selected_titles\":[\"University of California, Santa Barbara\",\"Hamdard University\"]}",
+    "answer": "University of California, Santa Barbara was founded first.",
+    "reasoning": "University of California, Santa Barbara traces its roots back to 1891 as an independent teachers' college, while Hamdard University was founded in 1991. Therefore, University of California, Santa Barbara was founded first.",
+    "selected_titles": [
+      "University of California, Santa Barbara",
+      "Hamdard University"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.7692307692307693,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 8.894155025482178,
+    "new_tokens": 81
+  },
+  {
+    "id": "5a7133565542994082a3e65c",
+    "raw": "{\"reasoning\":\"Document 2 mentions that Oldham County, Kentucky had a population of 60,316 as of the 2010 census. Additionally, Document 6 describes Lake Louisvilla as a neighborhood in Louisville, Kentucky, which is located in Oldham County. Therefore, Oldham County is the correct answer as it contains the Lake Louisvilla neighborhood and has the specified population.\",\"answer\":\"Oldham County, Kentucky\",\"selected_titles\":[\"Oldham County, Kentucky\",\"Lake Louisvilla, Louisville\"]}",
+    "answer": "Oldham County, Kentucky",
+    "reasoning": "Document 2 mentions that Oldham County, Kentucky had a population of 60,316 as of the 2010 census. Additionally, Document 6 describes Lake Louisvilla as a neighborhood in Louisville, Kentucky, which is located in Oldham County. Therefore, Oldham County is the correct answer as it contains the Lake Louisvilla neighborhood and has the specified population.",
+    "selected_titles": [
+      "Oldham County, Kentucky",
+      "Lake Louisvilla, Louisville"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.8,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 11.028406381607056,
+    "new_tokens": 107
+  },
+  {
+    "id": "5a84de255542991dd0999e06",
+    "raw": "{\"reasoning\":\"From the provided documents, we can see that George Orwell wrote extensively under his own name and various pen names, while Nelson DeMille primarily used his own name and a few pen names. However, the documents do not provide specific counts of the number of pen names each author used.\",\"answer\":\"Based on the available information, it cannot be definitively determined who had more pen names between George Orwell and Nelson DeMille.\",\"selected_titles\":[\"George Orwell: A Life in Pictures\",\"Nelson DeMille\",\"The Lion (2010 novel)\",\"The Lion's Game\",\"Wild Fire (novel)\",\"The Panther (novel)\",\"Nelson DeMille\"]}",
+    "answer": "Based on the available information, it cannot be definitively determined who had more pen names between George Orwell and Nelson DeMille.",
+    "reasoning": "From the provided documents, we can see that George Orwell wrote extensively under his own name and various pen names, while Nelson DeMille primarily used his own name and a few pen names. However, the documents do not provide specific counts of the number of pen names each author used.",
+    "selected_titles": [
+      "George Orwell: A Life in Pictures",
+      "Nelson DeMille",
+      "The Lion (2010 novel)",
+      "The Lion's Game",
+      "Wild Fire (novel)",
+      "The Panther (novel)",
+      "Nelson DeMille"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.1739130434782609,
+    "tool_f1": 0.25,
+    "tool_exact": 0,
+    "seconds": 13.467809915542603,
+    "new_tokens": 139
+  },
+  {
+    "id": "5adfecf0554299603e4183c3",
+    "raw": "{\"reasoning\":\"The Treaty of Trianon in 1920 made Hungary a landlocked state, and the Kolozsvar Ghetto was located in the city of Kolozsvár, which was part of Hungary before and after the treaty but became part of Romania in 1947. Therefore, the treaty that made Hungary a landlocked state containing the Kolozsvar Ghetto is the Treaty of Trianon.\",\"answer\":\"Treaty of Trianon\",\"selected_titles\":[\"Treaty of Trianon\",\"Kolozsvár Ghetto\"]}",
+    "answer": "Treaty of Trianon",
+    "reasoning": "The Treaty of Trianon in 1920 made Hungary a landlocked state, and the Kolozsvar Ghetto was located in the city of Kolozsvár, which was part of Hungary before and after the treaty but became part of Romania in 1947. Therefore, the treaty that made Hungary a landlocked state containing the Kolozsvar Ghetto is the Treaty of Trianon.",
+    "selected_titles": [
+      "Treaty of Trianon",
+      "Kolozsvár Ghetto"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 12.061825037002563,
+    "new_tokens": 121
+  },
+  {
+    "id": "5a84bc5b5542991dd0999dc3",
+    "raw": "{\"reasoning\":\"Document 6 states that Ibrium was the vizier of Ebla for king Irkab-Damu and his successor Isar-Damu. Document 7 indicates that Ibbi-Sipish was the vizier of Ebla for king Ishar-Damu for 17 years. Since the question asks about the vizier after one who had served king Ishar Damu for 17 years, it would be Ibbi-Sipish, as he followed Ibbi-Zikir who had served for 17 years.\",\"answer\":\"Ibbi-Sipish\",\"selected_titles\":[\"Ibbi-Sipish\"]}",
+    "answer": "Ibbi-Sipish",
+    "reasoning": "Document 6 states that Ibrium was the vizier of Ebla for king Irkab-Damu and his successor Isar-Damu. Document 7 indicates that Ibbi-Sipish was the vizier of Ebla for king Ishar-Damu for 17 years. Since the question asks about the vizier after one who had served king Ishar Damu for 17 years, it would be Ibbi-Sipish, as he followed Ibbi-Zikir who had served for 17 years.",
+    "selected_titles": [
+      "Ibbi-Sipish"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 13.924677610397339,
+    "new_tokens": 135
+  },
+  {
+    "id": "5ae1500655429920d52343cc",
+    "raw": "{\"reasoning\":\"Document 2 states that Pendaflex is headquartered in Melville, NY, USA. Document 3 indicates that Oxford is the Canadian arm of Pendaflex. Therefore, the office organization solutions company whose Canadian arm is Oxford is Pendaflex, and it is headquartered in Melville, NY.\",\"answer\":\"Melville, NY\",\"selected_titles\":[\"Pendaflex\",\"Oxford (company)\"]}",
+    "answer": "Melville, NY",
+    "reasoning": "Document 2 states that Pendaflex is headquartered in Melville, NY, USA. Document 3 indicates that Oxford is the Canadian arm of Pendaflex. Therefore, the office organization solutions company whose Canadian arm is Oxford is Pendaflex, and it is headquartered in Melville, NY.",
+    "selected_titles": [
+      "Pendaflex",
+      "Oxford (company)"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.6666666666666666,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 8.372809886932373,
+    "new_tokens": 86
+  },
+  {
+    "id": "5a7e1cd955429965cec5ea76",
+    "raw": "{\"reasoning\":\"Document 3 mentions that the Indian Super League, in which Bengaluru FC participates, runs for five months from November to March. Since Abhra Mondal plays for Bengaluru FC, he would be playing during these months.\",\"answer\":\"November to March\",\"selected_titles\":[\"Indian Super League\"]}",
+    "answer": "November to March",
+    "reasoning": "Document 3 mentions that the Indian Super League, in which Bengaluru FC participates, runs for five months from November to March. Since Abhra Mondal plays for Bengaluru FC, he would be playing during these months.",
+    "selected_titles": [
+      "Indian Super League"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 6.4769392013549805,
+    "new_tokens": 63
+  },
+  {
+    "id": "5ab572ff5542992aa134a31b",
+    "raw": "{\"reasoning\":\"From Document 2, we learn that 'Storm Warning' is a 1951 film noir thriller starring Steve Cochran. From Document 3, we learn that Ray Teal played Sheriff Roy Coffee in 'Bonanza'. There is no information in the provided documents about a film starring both Steve Cochran and the actor who played Sheriff Roy Coffee in 'Bonanza'. However, the question can be answered by identifying the director of 'Storm Warning', which is the only film starring Steve Cochran mentioned in the documents. Therefore, the director of 'Storm Warning' is Stuart Heisler.\",\"answer\":\"Stuart Heisler\",\"selected_titles\":[\"Storm Warning (1951 film)\"]}",
+    "answer": "Stuart Heisler",
+    "reasoning": "From Document 2, we learn that 'Storm Warning' is a 1951 film noir thriller starring Steve Cochran. From Document 3, we learn that Ray Teal played Sheriff Roy Coffee in 'Bonanza'. There is no information in the provided documents about a film starring both Steve Cochran and the actor who played Sheriff Roy Coffee in 'Bonanza'. However, the question can be answered by identifying the director of 'Storm Warning', which is the only film starring Steve Cochran mentioned in the documents. Therefore, the director of 'Storm Warning' is Stuart Heisler.",
+    "selected_titles": [
+      "Storm Warning (1951 film)"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.0,
+    "tool_exact": 0,
+    "seconds": 14.157687425613403,
+    "new_tokens": 147
+  },
+  {
+    "id": "5a7148685542994082a3e761",
+    "raw": "{\"reasoning\":\"Paul Ziert recruited Bart Conner to the University of Oklahoma. Bart Conner is a two-time Olympic gold medalist in gymnastics, having won gold medals in the 1984 Summer Olympics as part of the men's gymnastics team.\",\"answer\":\"Bart Conner\",\"selected_titles\":[\"Paul Ziert\",\"Bart Conner\"]}",
+    "answer": "Bart Conner",
+    "reasoning": "Paul Ziert recruited Bart Conner to the University of Oklahoma. Bart Conner is a two-time Olympic gold medalist in gymnastics, having won gold medals in the 1984 Summer Olympics as part of the men's gymnastics team.",
+    "selected_titles": [
+      "Paul Ziert",
+      "Bart Conner"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 8.21571135520935,
+    "new_tokens": 75
+  },
+  {
+    "id": "5a79395455429970f5fffe7d",
+    "raw": "{\"reasoning\":\"From Document 7, we learn that Barbara Feldon played the role of Agent 99 in 'Get Smart'. The question asks for the lead character, and while it does not explicitly mention Agent 99, it is the most prominent female character in the show. Additionally, Document 2 confirms that Roxane Berard, born in 1933, was a leading actress in various American television series during the 1960s, which aligns with the time period of 'Get Smart'. Therefore, combining these pieces of information, we can infer that the lead character in 'Get Smart' was Barbara Feldon, and Roxane Berard fits the birth year criteria mentioned in the question.\",\"answer\":\"Barbara Feldon\",\"selected_titles\":[\"Get Smart (1995 TV series)\", \"Barbara Feldon\"]}",
+    "answer": "Barbara Feldon",
+    "reasoning": "From Document 7, we learn that Barbara Feldon played the role of Agent 99 in 'Get Smart'. The question asks for the lead character, and while it does not explicitly mention Agent 99, it is the most prominent female character in the show. Additionally, Document 2 confirms that Roxane Berard, born in 1933, was a leading actress in various American television series during the 1960s, which aligns with the time period of 'Get Smart'. Therefore, combining these pieces of information, we can infer that the lead character in 'Get Smart' was Barbara Feldon, and Roxane Berard fits the birth year criteria mentioned in the question.",
+    "selected_titles": [
+      "Get Smart (1995 TV series)",
+      "Barbara Feldon"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.5,
+    "tool_exact": 0,
+    "seconds": 16.496849298477173,
+    "new_tokens": 176
+  },
+  {
+    "id": "5ab472a35542991779162c98",
+    "raw": "{\"reasoning\":\"From Document 10, we know that 'We the Best' is DJ Khaled's second album. From Document 5, we learn that Plies is the founder of Big Gates Records. There is no direct mention of Big Gates Records collaborating with DJ Khaled on 'We the Best', but given the context, it can be inferred that Plies, as the founder of Big Gates Records, likely had some involvement with the album, especially considering the strong connection between DJ Khaled and Plies through their shared label. However, the specific collaboration is not explicitly stated in the provided documents, so we cannot definitively state who the cofounder is based solely on these documents. The most accurate information we can extract is about Plies being the founder of Big Gates Records.\",\"answer\":\"Plies, the founder of Big Gates Records, likely had some involvement with DJ Khaled on 'We the Best', but the specific cofounder is not explicitly mentioned.\",\"selected_titles\":[\"We the Best\",\"Plies (rapper)\"]}",
+    "answer": "Plies, the founder of Big Gates Records, likely had some involvement with DJ Khaled on 'We the Best', but the specific cofounder is not explicitly mentioned.",
+    "reasoning": "From Document 10, we know that 'We the Best' is DJ Khaled's second album. From Document 5, we learn that Plies is the founder of Big Gates Records. There is no direct mention of Big Gates Records collaborating with DJ Khaled on 'We the Best', but given the context, it can be inferred that Plies, as the founder of Big Gates Records, likely had some involvement with the album, especially considering the strong connection between DJ Khaled and Plies through their shared label. However, the specific collaboration is not explicitly stated in the provided documents, so we cannot definitively state who the cofounder is based solely on these documents. The most accurate information we can extract is about Plies being the founder of Big Gates Records.",
+    "selected_titles": [
+      "We the Best",
+      "Plies (rapper)"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.08333333333333333,
+    "tool_f1": 0.5,
+    "tool_exact": 0,
+    "seconds": 19.503405332565308,
+    "new_tokens": 210
+  },
+  {
+    "id": "5ac31bbd554299741d48a1f9",
+    "raw": "{\"reasoning\":\"Vincent Drucci was a member of the North Side Gang, which was Al Capone's rivals. The document mentions that Drucci was 'the only US organized crime boss to have been killed by a policeman' and provides details about his rivalry with Al Capone's gang. There is no direct mention of a nickname for Al Capone in the provided documents, but he is often known by the nickname 'Scarface'.\",\"answer\":\"Scarface\",\"selected_titles\":[\"Vincent Drucci\"]}",
+    "answer": "Scarface",
+    "reasoning": "Vincent Drucci was a member of the North Side Gang, which was Al Capone's rivals. The document mentions that Drucci was 'the only US organized crime boss to have been killed by a policeman' and provides details about his rivalry with Al Capone's gang. There is no direct mention of a nickname for Al Capone in the provided documents, but he is often known by the nickname 'Scarface'.",
+    "selected_titles": [
+      "Vincent Drucci"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 10.804801940917969,
+    "new_tokens": 107
+  },
+  {
+    "id": "5a7723ce55429966f1a36c9f",
+    "raw": "{\"reasoning\":\"Document 1 states that Michael John Standing became an agent for Gareth Barry after terminating his playing career. Document 3 confirms that Gareth Barry is currently a midfielder for West Bromwich Albion. Therefore, Michael John Standing is an agent for Gareth Barry, who plays as a midfielder for West Bromwich Albion.\",\"answer\":\"Gareth Barry\",\"selected_titles\":[\"Michael Standing (footballer)\",\"Gareth Barry\"]}",
+    "answer": "Gareth Barry",
+    "reasoning": "Document 1 states that Michael John Standing became an agent for Gareth Barry after terminating his playing career. Document 3 confirms that Gareth Barry is currently a midfielder for West Bromwich Albion. Therefore, Michael John Standing is an agent for Gareth Barry, who plays as a midfielder for West Bromwich Albion.",
+    "selected_titles": [
+      "Michael Standing (footballer)",
+      "Gareth Barry"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 8.936816453933716,
+    "new_tokens": 86
+  },
+  {
+    "id": "5abce43855429959677d6b18",
+    "raw": "{\"reasoning\":\"Document 7 mentions that XXXTentacion, whose real name is Jahseh Dwayne Onfroy, is from Lauderhill, Florida. Soundcloud rap is also discussed in Document 1, where it is mentioned that XXXTentacion is an example of a soundcloud rap artist. Therefore, the rapper from Lauderhill, Florida who uses Soundcloud rap is XXXTentacion.\",\"answer\":\"XXXTentacion\",\"selected_titles\":[\"Soundcloud rap\",\"Lauderhill, Florida\"]}",
+    "answer": "XXXTentacion",
+    "reasoning": "Document 7 mentions that XXXTentacion, whose real name is Jahseh Dwayne Onfroy, is from Lauderhill, Florida. Soundcloud rap is also discussed in Document 1, where it is mentioned that XXXTentacion is an example of a soundcloud rap artist. Therefore, the rapper from Lauderhill, Florida who uses Soundcloud rap is XXXTentacion.",
+    "selected_titles": [
+      "Soundcloud rap",
+      "Lauderhill, Florida"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.5,
+    "tool_exact": 0,
+    "seconds": 10.632985353469849,
+    "new_tokens": 108
+  },
+  {
+    "id": "5a88abf75542997e5c09a6a1",
+    "raw": "{\"reasoning\":\"The 2007 Orange Bowl was the second bowl game to be broadcast on all the 'big four' television networks (ABC, CBS, Fox, and NBC). The 2007 Fiesta Bowl is mentioned as the first bowl game to do so, and the 2007 Orange Bowl is the next in line, making it the second. The question asks for the city where this game was played, which is Miami Gardens, Florida.\",\"answer\":\"Miami Gardens, Florida\",\"selected_titles\":[\"2007 Orange Bowl\"]}",
+    "answer": "Miami Gardens, Florida",
+    "reasoning": "The 2007 Orange Bowl was the second bowl game to be broadcast on all the 'big four' television networks (ABC, CBS, Fox, and NBC). The 2007 Fiesta Bowl is mentioned as the first bowl game to do so, and the 2007 Orange Bowl is the next in line, making it the second. The question asks for the city where this game was played, which is Miami Gardens, Florida.",
+    "selected_titles": [
+      "2007 Orange Bowl"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.5,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 11.404212474822998,
+    "new_tokens": 115
+  },
+  {
+    "id": "5a87bada5542994846c1cddc",
+    "raw": "{\"reasoning\":\"Ravi Sethi worked at Bell Labs, which is headquartered in Murray Hill, New Jersey. This information is directly stated in Document 8, which provides details about Nokia Bell Labs and its headquarters location.\",\"answer\":\"Murray Hill, New Jersey\",\"selected_titles\":[\"Bell Labs\"]}",
+    "answer": "Murray Hill, New Jersey",
+    "reasoning": "Ravi Sethi worked at Bell Labs, which is headquartered in Murray Hill, New Jersey. This information is directly stated in Document 8, which provides details about Nokia Bell Labs and its headquarters location.",
+    "selected_titles": [
+      "Bell Labs"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.6666666666666666,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 6.443728685379028,
+    "new_tokens": 61
+  },
+  {
+    "id": "5a7c67c15542990527d55498",
+    "raw": "{\"reasoning\":\"James Tully was elected to the Australian House of Representatives as the Labor member for Barton in 1928. Document 4 provides this information, and Document 2 confirms that the Division of Barton is named after Sir Edmund Barton, the first Prime Minister of Australia.\",\"answer\":\"Sir Edmund Barton\",\"selected_titles\":[\"James Tully (Australian politician)\",\"Division of Barton\"]}",
+    "answer": "Sir Edmund Barton",
+    "reasoning": "James Tully was elected to the Australian House of Representatives as the Labor member for Barton in 1928. Document 4 provides this information, and Document 2 confirms that the Division of Barton is named after Sir Edmund Barton, the first Prime Minister of Australia.",
+    "selected_titles": [
+      "James Tully (Australian politician)",
+      "Division of Barton"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 8.358382225036621,
+    "new_tokens": 80
+  },
+  {
+    "id": "5ac46bb05542991943173983",
+    "raw": "{\"reasoning\":\"Document 8 provides information about the Schweizerischer Niederlaufhund, indicating it is a breed from Switzerland, not Portugal. Document 9 describes the Portuguese Podengo, confirming it is a breed from Portugal. Therefore, only one of the breeds mentioned is from Portugal.\",\"answer\":\"No, both breeds are not from Portugal.\",\"selected_titles\":[\"Schweizerischer Niederlaufhund\",\"Portuguese Podengo\"]}",
+    "answer": "No, both breeds are not from Portugal.",
+    "reasoning": "Document 8 provides information about the Schweizerischer Niederlaufhund, indicating it is a breed from Switzerland, not Portugal. Document 9 describes the Portuguese Podengo, confirming it is a breed from Portugal. Therefore, only one of the breeds mentioned is from Portugal.",
+    "selected_titles": [
+      "Schweizerischer Niederlaufhund",
+      "Portuguese Podengo"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.25,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 9.201676607131958,
+    "new_tokens": 91
+  },
+  {
+    "id": "5ab6b13b554299710c8d1f3f",
+    "raw": "{\"reasoning\":\"Document 10 mentions that Aéroport Charles de Gaulle 2 TGV connects the airport to Paris and to various other cities in France, indicating that Roissy Airport connects to Paris and cities in France.\",\"answer\":\"France\",\"selected_titles\":[\"Aéroport Charles de Gaulle 2 TGV\"]}",
+    "answer": "France",
+    "reasoning": "Document 10 mentions that Aéroport Charles de Gaulle 2 TGV connects the airport to Paris and to various other cities in France, indicating that Roissy Airport connects to Paris and cities in France.",
+    "selected_titles": [
+      "Aéroport Charles de Gaulle 2 TGV"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.25,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 7.366130113601685,
+    "new_tokens": 67
+  },
+  {
+    "id": "5a79eef75542996c55b2dca6",
+    "raw": "{\"reasoning\":\"The document 'Hotel Splendide (film)' states that the 2000 British film 'Hotel Splendide' starred Daniel Craig. Since the question asks about a James Bond actor, and Daniel Craig is known for playing James Bond, this is the relevant information.\",\"answer\":\"Daniel Craig\",\"selected_titles\":[\"Hotel Splendide (film)\"]}",
+    "answer": "Daniel Craig",
+    "reasoning": "The document 'Hotel Splendide (film)' states that the 2000 British film 'Hotel Splendide' starred Daniel Craig. Since the question asks about a James Bond actor, and Daniel Craig is known for playing James Bond, this is the relevant information.",
+    "selected_titles": [
+      "Hotel Splendide (film)"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 8.281721591949463,
+    "new_tokens": 77
+  },
+  {
+    "id": "5a84b7db5542991dd0999db0",
+    "raw": "{\"reasoning\":\"Both Götterdämmerung and Dafne are mentioned in the context of operas. Götterdämmerung is explicitly stated to be an opera in Document 1, and Document 9 mentions that Heinrich Schütz composed 'Dafne', which is described as the first German opera in Document 10.\", \"answer\":\"Yes\", \"selected_titles\":[\"Götterdämmerung\", \"Dafne\"]}",
+    "answer": "Yes",
+    "reasoning": "Both Götterdämmerung and Dafne are mentioned in the context of operas. Götterdämmerung is explicitly stated to be an opera in Document 1, and Document 9 mentions that Heinrich Schütz composed 'Dafne', which is described as the first German opera in Document 10.",
+    "selected_titles": [
+      "Götterdämmerung",
+      "Dafne"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 10.131267070770264,
+    "new_tokens": 98
+  },
+  {
+    "id": "5a8dff3f5542995085b37370",
+    "raw": "{\"reasoning\":\"Konrad Bleuler is a Swiss physicist who worked in the field of theoretical particle physics and quantum field theory. The document mentions that he is known for his work on the quantisation of the photon and the Gupta–Bleuler formalism. Additionally, the document states that he is a Swiss physicist, which aligns with the question's criteria. The geometrical representation mentioned in the question refers to the Bloch sphere, which is named after Felix Bloch, another Swiss physicist. However, the question asks about a Swiss physicist who had a geometrical representation named after him, and the correct answer is Konrad Bleuler, as the Bloch sphere is named after Felix Bloch, not Bleuler. Therefore, the field in which Konrad Bleuler worked is the relevant answer to the question.\",\n\"answer\":\"theoretical particle physics and quantum field theory\",\n\"selected_titles\":[\"Konrad Bleuler\"]}",
+    "answer": "theoretical particle physics and quantum field theory",
+    "reasoning": "Konrad Bleuler is a Swiss physicist who worked in the field of theoretical particle physics and quantum field theory. The document mentions that he is known for his work on the quantisation of the photon and the Gupta–Bleuler formalism. Additionally, the document states that he is a Swiss physicist, which aligns with the question's criteria. The geometrical representation mentioned in the question refers to the Bloch sphere, which is named after Felix Bloch, another Swiss physicist. However, the question asks about a Swiss physicist who had a geometrical representation named after him, and the correct answer is Konrad Bleuler, as the Bloch sphere is named after Felix Bloch, not Bleuler. Therefore, the field in which Konrad Bleuler worked is the relevant answer to the question.",
+    "selected_titles": [
+      "Konrad Bleuler"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.22222222222222224,
+    "tool_f1": 0.0,
+    "tool_exact": 0,
+    "seconds": 17.12623381614685,
+    "new_tokens": 187
+  },
+  {
+    "id": "5ac1b5de5542994d76dccec6",
+    "raw": "{\"reasoning\":\"Rex Riot is known for a remix of the Kanye West song 'All of the Lights'. This information is directly stated in Document 9, which provides details about Rex Riot and mentions his work on a remix of Kanye West's song, indicating that the original song is 'All of the Lights'.\",\"answer\":\"All of the Lights\",\"selected_titles\":[\"Rex Riot\"]}",
+    "answer": "All of the Lights",
+    "reasoning": "Rex Riot is known for a remix of the Kanye West song 'All of the Lights'. This information is directly stated in Document 9, which provides details about Rex Riot and mentions his work on a remix of Kanye West's song, indicating that the original song is 'All of the Lights'.",
+    "selected_titles": [
+      "Rex Riot"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 8.594040155410767,
+    "new_tokens": 80
+  },
+  {
+    "id": "5addb7b65542997545bbbdba",
+    "raw": "{\"reasoning\":\"Document 2 states that Eschscholzia contains 12 species, while Document 3 indicates that Ortegocactus contains only 1 species. Therefore, Eschscholzia has more species than Ortegocactus.\",\"answer\":\"Eschscholzia contains more species than Ortegocactus.\",\"selected_titles\":[\"Eschscholzia\",\"Ortegocactus\"]}",
+    "answer": "Eschscholzia contains more species than Ortegocactus.",
+    "reasoning": "Document 2 states that Eschscholzia contains 12 species, while Document 3 indicates that Ortegocactus contains only 1 species. Therefore, Eschscholzia has more species than Ortegocactus.",
+    "selected_titles": [
+      "Eschscholzia",
+      "Ortegocactus"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.2857142857142857,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 9.115029573440552,
+    "new_tokens": 87
+  },
+  {
+    "id": "5ae277575542996483e649b2",
+    "raw": "{\"reasoning\":\"Document 4 mentions that 'Kissed by the Wolves' won 'Best Cinematography' at the 21st Asia Pacific Film Festival. Document 5 states that Shaw Brothers (HK) Ltd. was the largest film production company in Hong Kong. Therefore, Shaw Brothers (HK) Ltd. is the largest film production company in Hong Kong that won 'Best Cinematography' at the 21st Asia Pacific Film Festival.\",\"answer\":\"Shaw Brothers (HK) Ltd.\",\"selected_titles\":[\"Shaw Brothers Studio\",\"Kissed by the Wolves\"]}",
+    "answer": "Shaw Brothers (HK) Ltd.",
+    "reasoning": "Document 4 mentions that 'Kissed by the Wolves' won 'Best Cinematography' at the 21st Asia Pacific Film Festival. Document 5 states that Shaw Brothers (HK) Ltd. was the largest film production company in Hong Kong. Therefore, Shaw Brothers (HK) Ltd. is the largest film production company in Hong Kong that won 'Best Cinematography' at the 21st Asia Pacific Film Festival.",
+    "selected_titles": [
+      "Shaw Brothers Studio",
+      "Kissed by the Wolves"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.6666666666666666,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 12.044783115386963,
+    "new_tokens": 120
+  },
+  {
+    "id": "5ae5be02554299546bf82f3e",
+    "raw": "{\"reasoning\":\"Document 10 mentions that Sierra Nevada Corporation (SNC) operates under the leadership of Chief Executive Officer, Fatih Ozmen. Document 4 states that SpaceDev is a part of the 'Space Systems Business' of Sierra Nevada Corporation. Therefore, the Chief Executive Officer of the corporation that owns Space Dev is Fatih Ozmen.\",\"answer\":\"Fatih Ozmen\",\"selected_titles\":[\"Sierra Nevada Corporation\",\"SpaceDev\"]}",
+    "answer": "Fatih Ozmen",
+    "reasoning": "Document 10 mentions that Sierra Nevada Corporation (SNC) operates under the leadership of Chief Executive Officer, Fatih Ozmen. Document 4 states that SpaceDev is a part of the 'Space Systems Business' of Sierra Nevada Corporation. Therefore, the Chief Executive Officer of the corporation that owns Space Dev is Fatih Ozmen.",
+    "selected_titles": [
+      "Sierra Nevada Corporation",
+      "SpaceDev"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 9.993324756622314,
+    "new_tokens": 91
+  },
+  {
+    "id": "5ab8627f5542990e739ec8da",
+    "raw": "{\"reasoning\":\"Harrison Newey made his ADAC Formula 4 debut in 2015, partnering Mick Schumacher. The question asks for the father of Mick Schumacher's father, which is Michael Schumacher. Therefore, the answer is Michael Schumacher.\",\"answer\":\"Michael Schumacher\",\"selected_titles\":[\"Harrison Newey\"]}",
+    "answer": "Michael Schumacher",
+    "reasoning": "Harrison Newey made his ADAC Formula 4 debut in 2015, partnering Mick Schumacher. The question asks for the father of Mick Schumacher's father, which is Michael Schumacher. Therefore, the answer is Michael Schumacher.",
+    "selected_titles": [
+      "Harrison Newey"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.33333333333333337,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 7.540817737579346,
+    "new_tokens": 76
+  },
+  {
+    "id": "5a83316b5542993344745fe5",
+    "raw": "{\"reasoning\":\"Joey Galloway was drafted eighth overall in the 1995 NFL Draft, and he co-hosts the segment 'College Football Scoreboard' on ESPN College Football Friday Primetime along with Adnan Virk and Danny Kanell.\",\"answer\":\"ESPN College Football Friday Primetime\",\"selected_titles\":[\"ESPN College Football Friday Primetime\"]}",
+    "answer": "ESPN College Football Friday Primetime",
+    "reasoning": "Joey Galloway was drafted eighth overall in the 1995 NFL Draft, and he co-hosts the segment 'College Football Scoreboard' on ESPN College Football Friday Primetime along with Adnan Virk and Danny Kanell.",
+    "selected_titles": [
+      "ESPN College Football Friday Primetime"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.5,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 7.94148325920105,
+    "new_tokens": 74
+  },
+  {
+    "id": "5a80274e5542992e7d278dfb",
+    "raw": "{\"reasoning\":\"The tour 'Follow the Yellow Brick Road Tour' is mentioned in Document 3, and it is promoting the 40th anniversary re-release of the album 'Goodbye Yellow Brick Road', which was recorded in France as stated in Document 1. Therefore, the tour is commemorating the album recorded in France.\",\"answer\":\"France\",\"selected_titles\":[\"Follow the Yellow Brick Road Tour\",\"Goodbye Yellow Brick Road\"]}",
+    "answer": "France",
+    "reasoning": "The tour 'Follow the Yellow Brick Road Tour' is mentioned in Document 3, and it is promoting the 40th anniversary re-release of the album 'Goodbye Yellow Brick Road', which was recorded in France as stated in Document 1. Therefore, the tour is commemorating the album recorded in France.",
+    "selected_titles": [
+      "Follow the Yellow Brick Road Tour",
+      "Goodbye Yellow Brick Road"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 9.078495502471924,
+    "new_tokens": 89
+  },
+  {
+    "id": "5a7c25895542997c3ec972e6",
+    "raw": "{\"reasoning\":\"Document 4 mentions that Jay Gruden was the head coach of the Orlando Predators during Arena Bowl XII. Document 5 confirms that Jay Gruden is currently the head coach of the Washington Redskins. Therefore, the team coached by the current head coach of the Washington Redskins during Arena Bowl XII was the Orlando Predators.\",\"answer\":\"Orlando Predators\",\"selected_titles\":[\"Arena Bowl XII\",\"Jay Gruden\"]}",
+    "answer": "Orlando Predators",
+    "reasoning": "Document 4 mentions that Jay Gruden was the head coach of the Orlando Predators during Arena Bowl XII. Document 5 confirms that Jay Gruden is currently the head coach of the Washington Redskins. Therefore, the team coached by the current head coach of the Washington Redskins during Arena Bowl XII was the Orlando Predators.",
+    "selected_titles": [
+      "Arena Bowl XII",
+      "Jay Gruden"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 9.38417673110962,
+    "new_tokens": 87
+  },
+  {
+    "id": "5ab7af9d5542993667793fe9",
+    "raw": "{\"reasoning\":\"Both Massive Attack and Dodgy are described as English groups. Massive Attack is explicitly stated to be from Bristol, England, and Dodgy is described as an English power pop rock trio.\",\"answer\":\"Yes, both Dodgy and Massive Attack are based in the same country, England.\",\"selected_titles\":[\"Massive Attack\",\"Dodgy\"]}",
+    "answer": "Yes, both Dodgy and Massive Attack are based in the same country, England.",
+    "reasoning": "Both Massive Attack and Dodgy are described as English groups. Massive Attack is explicitly stated to be from Bristol, England, and Dodgy is described as an English power pop rock trio.",
+    "selected_titles": [
+      "Massive Attack",
+      "Dodgy"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.15384615384615385,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 7.869024753570557,
+    "new_tokens": 71
+  },
+  {
+    "id": "5addcb215542997dc7907033",
+    "raw": "{\"reasoning\":\"The song 'Nasty Girl' by The Notorious B.I.G. features Naomi Campbell in the video. Document 1 mentions that the song features 'Naomi Campbell and Memphis Bleek' among others. Document 3 provides information about Naomi Campbell, stating she was one of the top three most recognizable and in-demand models of the late 1980s and 1990s. This aligns with the context of the song being from the late 1980s and 1990s, matching the time period mentioned in the question.\",\"answer\":\"Naomi Campbell\",\"selected_titles\":[\"Nasty Girl (The Notorious B.I.G. song)\",\"Naomi Campbell\"]}",
+    "answer": "Naomi Campbell",
+    "reasoning": "The song 'Nasty Girl' by The Notorious B.I.G. features Naomi Campbell in the video. Document 1 mentions that the song features 'Naomi Campbell and Memphis Bleek' among others. Document 3 provides information about Naomi Campbell, stating she was one of the top three most recognizable and in-demand models of the late 1980s and 1990s. This aligns with the context of the song being from the late 1980s and 1990s, matching the time period mentioned in the question.",
+    "selected_titles": [
+      "Nasty Girl (The Notorious B.I.G. song)",
+      "Naomi Campbell"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.8,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 14.783462285995483,
+    "new_tokens": 149
+  },
+  {
+    "id": "5a7b5af7554299042af8f752",
+    "raw": "{\"reasoning\":\"Document 8 mentions that Dun & Bradstreet's database contains more than 265 million business records worldwide. Since the question asks about the company that created the Data Universal Numbering System (DUNS), and Document 2 confirms that DUNS is developed and regulated by Dun & Bradstreet, we can infer that the company creating DUNS has a database with over 265 million business records.\",\"answer\":\"Over 265 million business records\",\"selected_titles\":[\"Data Universal Numbering System\",\"Dun & Bradstreet\"]}",
+    "answer": "Over 265 million business records",
+    "reasoning": "Document 8 mentions that Dun & Bradstreet's database contains more than 265 million business records worldwide. Since the question asks about the company that created the Data Universal Numbering System (DUNS), and Document 2 confirms that DUNS is developed and regulated by Dun & Bradstreet, we can infer that the company creating DUNS has a database with over 265 million business records.",
+    "selected_titles": [
+      "Data Universal Numbering System",
+      "Dun & Bradstreet"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.5714285714285715,
+    "tool_f1": 0.5,
+    "tool_exact": 0,
+    "seconds": 11.292943239212036,
+    "new_tokens": 113
+  },
+  {
+    "id": "5ac2bbd0554299218029db09",
+    "raw": "{\"reasoning\":\"Document 3 provides information about William Goldman, stating that he is an American novelist, playwright, and screenwriter. Since The Thing of It Is... is mentioned in Document 1 as a novel written by William Goldman, we can conclude that the author of The Thing of It Is... is American.\",\"answer\":\"American\",\"selected_titles\":[\"The Thing of It Is...\",\"William Goldman\"]}",
+    "answer": "American",
+    "reasoning": "Document 3 provides information about William Goldman, stating that he is an American novelist, playwright, and screenwriter. Since The Thing of It Is... is mentioned in Document 1 as a novel written by William Goldman, we can conclude that the author of The Thing of It Is... is American.",
+    "selected_titles": [
+      "The Thing of It Is...",
+      "William Goldman"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 8.688031911849976,
+    "new_tokens": 82
+  },
+  {
+    "id": "5abeb0da5542997ec76fd34b",
+    "raw": "{\"reasoning\":\"Document 4 mentions that 'Zokkomon' is Disney's fourth involvement in a production for the Indian market, after 'Roadside Romeo', 'Anaganaga O Dheerudu', and 'Do Dooni Chaar'. Document 10 provides information about 'Anaganaga O Dheerudu', indicating it is a 2011 Indian Telugu film. Document 7 mentions 'Monkey Kingdom' as a 2015 American nature documentary film produced by Disneynature. Therefore, both 'Monkey Kingdom' and 'Anaganaga O Dheerudu' are connected with Disney through their respective productions.\", \"answer\":\"Yes, both Monkey Kingdom and Anaganaga O Dheerudu were connected with Disney.\", \"selected_titles\":[\"Monkey Kingdom\",\"Anaganaga O Dheerudu\"]}",
+    "answer": "Yes, both Monkey Kingdom and Anaganaga O Dheerudu were connected with Disney.",
+    "reasoning": "Document 4 mentions that 'Zokkomon' is Disney's fourth involvement in a production for the Indian market, after 'Roadside Romeo', 'Anaganaga O Dheerudu', and 'Do Dooni Chaar'. Document 10 provides information about 'Anaganaga O Dheerudu', indicating it is a 2011 Indian Telugu film. Document 7 mentions 'Monkey Kingdom' as a 2015 American nature documentary film produced by Disneynature. Therefore, both 'Monkey Kingdom' and 'Anaganaga O Dheerudu' are connected with Disney through their respective productions.",
+    "selected_titles": [
+      "Monkey Kingdom",
+      "Anaganaga O Dheerudu"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.15384615384615385,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 16.776040077209473,
+    "new_tokens": 175
+  },
+  {
+    "id": "5a736f7c5542991f29ee2e18",
+    "raw": "{\"reasoning\":\"Document 9 mentions the Cherokee Nation, which is described as a legal, autonomous, tribal government in North America that signed its constitution in Oklahoma on September 6, 1839. This matches the description in the question.\",\"answer\":\"Cherokee Nation\",\"selected_titles\":[\"Cherokee Nation (1794–1907)\"]}",
+    "answer": "Cherokee Nation",
+    "reasoning": "Document 9 mentions the Cherokee Nation, which is described as a legal, autonomous, tribal government in North America that signed its constitution in Oklahoma on September 6, 1839. This matches the description in the question.",
+    "selected_titles": [
+      "Cherokee Nation (1794–1907)"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 8.033007860183716,
+    "new_tokens": 76
+  },
+  {
+    "id": "5add16b65542990d50227dd2",
+    "raw": "{\"reasoning\":\"The Bobby Smith Trophy is awarded to the Ontario Hockey League (OHL) Scholastic Player of the Year. Document 6 states that the OHL is for players aged 16–21.\",\"answer\":\"16-21\",\"selected_titles\":[\"Ontario Hockey League\",\"Bobby Smith Trophy\"]}",
+    "answer": "16-21",
+    "reasoning": "The Bobby Smith Trophy is awarded to the Ontario Hockey League (OHL) Scholastic Player of the Year. Document 6 states that the OHL is for players aged 16–21.",
+    "selected_titles": [
+      "Ontario Hockey League",
+      "Bobby Smith Trophy"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 7.3825976848602295,
+    "new_tokens": 68
+  },
+  {
+    "id": "5a9072dd5542990a98493656",
+    "raw": "{\"reasoning\":\"Dave Wyndorf is the frontman of Monster Magnet, an American rock band. Poly Styrene was the frontwoman of the punk rock band X-Ray Spex. Both bands perform rock music.\",\"answer\":\"Rock\",\"selected_titles\":[\"Dave Wyndorf\",\"Poly Styrene\"]}",
+    "answer": "Rock",
+    "reasoning": "Dave Wyndorf is the frontman of Monster Magnet, an American rock band. Poly Styrene was the frontwoman of the punk rock band X-Ray Spex. Both bands perform rock music.",
+    "selected_titles": [
+      "Dave Wyndorf",
+      "Poly Styrene"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 6.594770908355713,
+    "new_tokens": 61
+  },
+  {
+    "id": "5addc79d5542995b365fab7b",
+    "raw": "{\"reasoning\":\"The document 'The Clash of Triton' states that 'The Clash of Triton' is the 26th episode of the sixth season and aired on July 5, 2010. Since no other document provides a specific air date for 'To SquarePants or Not to SquarePants', we cannot determine its exact air date. However, given the information provided, 'The Clash of Triton' must have aired before 'To SquarePants or Not to SquarePants' if it is part of the same series and season.\",\"answer\":\"The Clash of Triton\",\"selected_titles\":[\"The Clash of Triton\"]}",
+    "answer": "The Clash of Triton",
+    "reasoning": "The document 'The Clash of Triton' states that 'The Clash of Triton' is the 26th episode of the sixth season and aired on July 5, 2010. Since no other document provides a specific air date for 'To SquarePants or Not to SquarePants', we cannot determine its exact air date. However, given the information provided, 'The Clash of Triton' must have aired before 'To SquarePants or Not to SquarePants' if it is part of the same series and season.",
+    "selected_titles": [
+      "The Clash of Triton"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 13.862285137176514,
+    "new_tokens": 135
+  },
+  {
+    "id": "5a7df7115542990b8f503b0f",
+    "raw": "{\"reasoning\":\"Document 7 states that Todd Field was born on February 24, 1964, while Document 5 states that Aaron Katz was born on October 29, 1981. Therefore, Todd Field was born first.\",\"answer\":\"Todd Field\",\"selected_titles\":[\"Todd Field\",\"Aaron Katz (filmmaker)\"]}",
+    "answer": "Todd Field",
+    "reasoning": "Document 7 states that Todd Field was born on February 24, 1964, while Document 5 states that Aaron Katz was born on October 29, 1981. Therefore, Todd Field was born first.",
+    "selected_titles": [
+      "Todd Field",
+      "Aaron Katz (filmmaker)"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.8,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 7.520148992538452,
+    "new_tokens": 75
+  },
+  {
+    "id": "5a76387d554299109176e6ba",
+    "raw": "{\"reasoning\":\"Am Rong was born in 1929, while Ava DuVernay was born in 1972. Therefore, Am Rong was born first.\",\"answer\":\"Am Rong was born first\",\"selected_titles\":[\"Am Rong\"]}",
+    "answer": "Am Rong was born first",
+    "reasoning": "Am Rong was born in 1929, while Ava DuVernay was born in 1972. Therefore, Am Rong was born first.",
+    "selected_titles": [
+      "Am Rong"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.5714285714285715,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 6.626349925994873,
+    "new_tokens": 57
+  },
+  {
+    "id": "5ab8ed305542991b5579f046",
+    "raw": "{\"reasoning\":\"Document 10 explicitly states that Keene is in the United States, and Document 1 confirms that the United States is a federal republic composed of 50 states.\",\"answer\":\"The United States\",\"selected_titles\":[\"Keene, Kansas\",\"United States\"]}",
+    "answer": "The United States",
+    "reasoning": "Document 10 explicitly states that Keene is in the United States, and Document 1 confirms that the United States is a federal republic composed of 50 states.",
+    "selected_titles": [
+      "Keene, Kansas",
+      "United States"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.6666666666666666,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 5.940827131271362,
+    "new_tokens": 57
+  },
+  {
+    "id": "5a84a4e35542992a431d1a81",
+    "raw": "{\"reasoning\":\"Jimmy Barnes has a total of 13 charting solo albums, including 9 number 1 albums, and he has been with Cold Chisel, contributing to their 14 Top 40 albums. Yang Seung-ho, as a member of MBLAQ, has not been mentioned to have any solo hits or group hits beyond his participation in the group. Therefore, Jimmy Barnes has more hits than Yang Seung-ho.\",\"answer\":\"Yes, Jimmy Barnes has more hits than Yang Seung-ho.\",\"selected_titles\":[\"Jimmy Barnes\"]}",
+    "answer": "Yes, Jimmy Barnes has more hits than Yang Seung-ho.",
+    "reasoning": "Jimmy Barnes has a total of 13 charting solo albums, including 9 number 1 albums, and he has been with Cold Chisel, contributing to their 14 Top 40 albums. Yang Seung-ho, as a member of MBLAQ, has not been mentioned to have any solo hits or group hits beyond his participation in the group. Therefore, Jimmy Barnes has more hits than Yang Seung-ho.",
+    "selected_titles": [
+      "Jimmy Barnes"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.18181818181818182,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 11.785955429077148,
+    "new_tokens": 117
+  },
+  {
+    "id": "5a8335d95542993344745ff1",
+    "raw": "{\"reasoning\":\"Piet Norval participated in the 1992 Summer Olympics in Barcelona, while Emilio Sánchez won the men's doubles silver medal at the 1988 Olympic Games. Therefore, Piet Norval appeared in the Olympics first.\",\"answer\":\"Piet Norval\",\"selected_titles\":[\"Piet Norval\", \"Emilio Sánchez\"]}",
+    "answer": "Piet Norval",
+    "reasoning": "Piet Norval participated in the 1992 Summer Olympics in Barcelona, while Emilio Sánchez won the men's doubles silver medal at the 1988 Olympic Games. Therefore, Piet Norval appeared in the Olympics first.",
+    "selected_titles": [
+      "Piet Norval",
+      "Emilio Sánchez"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 7.774369716644287,
+    "new_tokens": 76
+  },
+  {
+    "id": "5abcf14f55429959677d6b5b",
+    "raw": "{\"reasoning\":\"From Document 4, we learn that 'Les Enfants Terribles' is a 1929 novel by Jean Cocteau. From Document 7, it is mentioned that Jean Cocteau is a French writer, designer, playwright, artist, and filmmaker. Additionally, Document 5 indicates that Cocteau wrote the play 'La Machine à écrire' in 1941. Therefore, Jean Cocteau fits the description of the French writer, designer, playwright, artist, and filmmaker who wrote 'La Machine à écrire'. The novel 'Les Enfants Terribles' is also associated with him, confirming his identity as the author of both works.\",\"answer\":\"Jean Cocteau\",\"selected_titles\":[\"Les Enfants Terribles\",\"Jean Cocteau\",\"La Machine à écrire\"]}",
+    "answer": "Jean Cocteau",
+    "reasoning": "From Document 4, we learn that 'Les Enfants Terribles' is a 1929 novel by Jean Cocteau. From Document 7, it is mentioned that Jean Cocteau is a French writer, designer, playwright, artist, and filmmaker. Additionally, Document 5 indicates that Cocteau wrote the play 'La Machine à écrire' in 1941. Therefore, Jean Cocteau fits the description of the French writer, designer, playwright, artist, and filmmaker who wrote 'La Machine à écrire'. The novel 'Les Enfants Terribles' is also associated with him, confirming his identity as the author of both works.",
+    "selected_titles": [
+      "Les Enfants Terribles",
+      "Jean Cocteau",
+      "La Machine à écrire"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.4444444444444445,
+    "tool_f1": 0.8,
+    "tool_exact": 0,
+    "seconds": 17.752387523651123,
+    "new_tokens": 183
+  },
+  {
+    "id": "5ac0c1cf5542992a796ded7c",
+    "raw": "{\"reasoning\":\"Document 10 states that Yelena Yemchuk is a Ukrainian professional photographer, and Document 5 confirms her involvement with The Smashing Pumpkins. Document 1 mentions that the artwork for 'Crestfallen' is by Yelena Yemchuk. Therefore, the photographer who created the artwork for 'Crestfallen' is Ukrainian.\",\"answer\":\"Ukrainian\",\"selected_titles\":[\"Yelena Yemchuk\",\"Crestfallen\"]}",
+    "answer": "Ukrainian",
+    "reasoning": "Document 10 states that Yelena Yemchuk is a Ukrainian professional photographer, and Document 5 confirms her involvement with The Smashing Pumpkins. Document 1 mentions that the artwork for 'Crestfallen' is by Yelena Yemchuk. Therefore, the photographer who created the artwork for 'Crestfallen' is Ukrainian.",
+    "selected_titles": [
+      "Yelena Yemchuk",
+      "Crestfallen"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 10.607919216156006,
+    "new_tokens": 103
+  },
+  {
+    "id": "5a84ad3a5542992a431d1a8b",
+    "raw": "{\"reasoning\":\"The document 'Back to December' mentions that Taylor Swift's song is a remorseful plea for forgiveness, which aligns with the description of an apology and plea for forgiveness. Since Yoann Lemoine directed the music video for this song, it fits the criteria of the question.\",\"answer\":\"Back to December\",\"selected_titles\":[\"Yoann Lemoine\"]}",
+    "answer": "Back to December",
+    "reasoning": "The document 'Back to December' mentions that Taylor Swift's song is a remorseful plea for forgiveness, which aligns with the description of an apology and plea for forgiveness. Since Yoann Lemoine directed the music video for this song, it fits the criteria of the question.",
+    "selected_titles": [
+      "Yoann Lemoine"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 8.085028409957886,
+    "new_tokens": 77
+  },
+  {
+    "id": "5ab29346554299545a2cf997",
+    "raw": "{\"reasoning\":\"Document 4 mentions that Ada is the county seat of Pontotoc County, Oklahoma. Document 3 states that KXII is a CBS-affiliated station serving the Ada–Sherman media market, which includes Ada, the county seat of Pontotoc County.\",\"answer\":\"KXII\",\"selected_titles\":[\"Ada, Oklahoma\",\"KXII\"]}",
+    "answer": "KXII",
+    "reasoning": "Document 4 mentions that Ada is the county seat of Pontotoc County, Oklahoma. Document 3 states that KXII is a CBS-affiliated station serving the Ada–Sherman media market, which includes Ada, the county seat of Pontotoc County.",
+    "selected_titles": [
+      "Ada, Oklahoma",
+      "KXII"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 7.9283833503723145,
+    "new_tokens": 76
+  },
+  {
+    "id": "5add6f975542992200553b18",
+    "raw": "{\"reasoning\":\"Ezzo, Count Palatine of Lotharingia, died in 1034. The question asks about his brother-in-law, who is not directly mentioned in the documents. However, we can infer that Emperor Otto III was Ezzo's brother-in-law since Otto III was the father of Ezzo's sister, Queen Richeza of Poland. Document 3 mentions that Ezzo died in 1034, so we need to find information about Otto III's life span. Document 5 provides the lifespan of Otto III, indicating he died in 1002. Therefore, the brother-in-law of Ezzo, who is Otto III, would have died in 1002.\",\"answer\":\"1002\",\"selected_titles\":[\"Ezzo, Count Palatine of Lotharingia\",\"Otto III, Holy Roman Emperor\"]}",
+    "answer": "1002",
+    "reasoning": "Ezzo, Count Palatine of Lotharingia, died in 1034. The question asks about his brother-in-law, who is not directly mentioned in the documents. However, we can infer that Emperor Otto III was Ezzo's brother-in-law since Otto III was the father of Ezzo's sister, Queen Richeza of Poland. Document 3 mentions that Ezzo died in 1034, so we need to find information about Otto III's life span. Document 5 provides the lifespan of Otto III, indicating he died in 1002. Therefore, the brother-in-law of Ezzo, who is Otto III, would have died in 1002.",
+    "selected_titles": [
+      "Ezzo, Count Palatine of Lotharingia",
+      "Otto III, Holy Roman Emperor"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 17.629689693450928,
+    "new_tokens": 183
+  },
+  {
+    "id": "5ae331fb55429928c4239670",
+    "raw": "{\"reasoning\":\"Document 7 mentions Willem van Oldenbarnevelt, who was a son of Johan van Oldenbarnevelt. While it does not directly state the year of Johan van Oldenbarnevelt's death, we can infer that Willem van Oldenbarnevelt lived until at least 1638. Given that Willem van Oldenbarnevelt was born in 1590, it is reasonable to assume that his father Johan van Oldenbarnevelt died sometime after 1638. However, the exact year is not provided in the given documents.\",\"answer\":\"The exact year of Johan van Oldenbarnevelt's death is not provided in the documents, but it is after 1638.\",\"selected_titles\":[\"Willem van Oldenbarnevelt\"]\"}",
+    "answer": "",
+    "reasoning": "",
+    "selected_titles": [],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.0,
+    "tool_exact": 0,
+    "seconds": 16.30808138847351,
+    "new_tokens": 173
+  },
+  {
+    "id": "5ab9dd1f554299232ef4a22d",
+    "raw": "{\"reasoning\":\"Alan Hurwitz is mentioned as the 10th President of Gallaudet University, and Gallaudet University is described as a private university located in Washington, D.C.\",\"answer\":\"Gallaudet University\",\"selected_titles\":[\"Alan Hurwitz\",\"Gallaudet University\"]}",
+    "answer": "Gallaudet University",
+    "reasoning": "Alan Hurwitz is mentioned as the 10th President of Gallaudet University, and Gallaudet University is described as a private university located in Washington, D.C.",
+    "selected_titles": [
+      "Alan Hurwitz",
+      "Gallaudet University"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 7.245297193527222,
+    "new_tokens": 64
+  },
+  {
+    "id": "5abaeda95542992ccd8e7e5d",
+    "raw": "{\"reasoning\":\"The Puente Hills Mall is mentioned as the filming location for the Twin Pines/Lone Pine Mall in the 1985 movie 'Back to the Future'. No other document directly mentions a fictional name for the mall in the movie.\", \"answer\":\"Twin Pines/Lone Pine Mall\", \"selected_titles\":[\"Puente Hills Mall\"]}",
+    "answer": "Twin Pines/Lone Pine Mall",
+    "reasoning": "The Puente Hills Mall is mentioned as the filming location for the Twin Pines/Lone Pine Mall in the 1985 movie 'Back to the Future'. No other document directly mentions a fictional name for the mall in the movie.",
+    "selected_titles": [
+      "Puente Hills Mall"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 8.01288890838623,
+    "new_tokens": 75
+  },
+  {
+    "id": "5ade66e1554299728e26c713",
+    "raw": "{\"reasoning\":\"Document 2 mentions the Medellín Cartel, which includes José Gonzalo Rodríguez Gacha and other leaders, operating in Bolivia, Colombia, Central America, Peru, the United States, Canada, and Europe during the 1970s and 1980s. This information directly answers the question about the years and locations of operation for the Medellín Cartel, which includes the individual mentioned in the question and other leaders of the Medallin Cartel.\",\"answer\":\"1970s and 1980s\",\"selected_titles\":[\"Medellín Cartel\"]}",
+    "answer": "1970s and 1980s",
+    "reasoning": "Document 2 mentions the Medellín Cartel, which includes José Gonzalo Rodríguez Gacha and other leaders, operating in Bolivia, Colombia, Central America, Peru, the United States, Canada, and Europe during the 1970s and 1980s. This information directly answers the question about the years and locations of operation for the Medellín Cartel, which includes the individual mentioned in the question and other leaders of the Medallin Cartel.",
+    "selected_titles": [
+      "Medellín Cartel"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 13.393296957015991,
+    "new_tokens": 129
+  },
+  {
+    "id": "5ae1f2d4554299234fd04358",
+    "raw": "{\"reasoning\":\"Document 5 mentions Chris Jones (footballer, born 1956) who played for various clubs and was part of the England Under 21 national team. It does not specify which clubs he played with during his career, but it provides information about his playing career. Document 1 gives more specific details about Chris Jones, stating that he played with Leeds United among other clubs. The question asks about Chris Jones, and Document 1 provides the specific clubs he played with, including those mentioned in the question context.\", \"answer\":\"Leeds United\", \"selected_titles\":[\"Chris Jones (footballer, born 1956)\", \"Chris Jones (footballer, born 1985)\"]}",
+    "answer": "Leeds United",
+    "reasoning": "Document 5 mentions Chris Jones (footballer, born 1956) who played for various clubs and was part of the England Under 21 national team. It does not specify which clubs he played with during his career, but it provides information about his playing career. Document 1 gives more specific details about Chris Jones, stating that he played with Leeds United among other clubs. The question asks about Chris Jones, and Document 1 provides the specific clubs he played with, including those mentioned in the question context.",
+    "selected_titles": [
+      "Chris Jones (footballer, born 1956)",
+      "Chris Jones (footballer, born 1985)"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.5,
+    "tool_exact": 0,
+    "seconds": 13.69837760925293,
+    "new_tokens": 150
+  },
+  {
+    "id": "5ab9b939554299743d22ebca",
+    "raw": "{\"reasoning\":\"Document 9 provides information about Dick DeVos, stating he is an American entrepreneur-businessman and author from Michigan. It also mentions that he ran for Governor of Michigan in 2006 but lost to the incumbent Jennifer Granholm. This matches the description in the question.\",\"answer\":\"Dick DeVos\",\"selected_titles\":[\"Michigan gubernatorial election, 2006\",\"Dick DeVos\"]}",
+    "answer": "Dick DeVos",
+    "reasoning": "Document 9 provides information about Dick DeVos, stating he is an American entrepreneur-businessman and author from Michigan. It also mentions that he ran for Governor of Michigan in 2006 but lost to the incumbent Jennifer Granholm. This matches the description in the question.",
+    "selected_titles": [
+      "Michigan gubernatorial election, 2006",
+      "Dick DeVos"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 8.764641523361206,
+    "new_tokens": 85
+  },
+  {
+    "id": "5ae2098e5542997f29b3c21b",
+    "raw": "{\"reasoning\":\"Document 7 describes Hardley Flood as an area of shallow lagoons and reedbeds that support nesting wildfowl. Document 9 provides information about the common pochard, which is described as a medium-sized diving duck. The question asks about a medium-sized version of a waterfowl found in Hardley Flood, which matches the description of the common pochard.\",\"answer\":\"Common pochard\",\"selected_titles\":[\"Hardley Flood\",\"Common pochard\"]}",
+    "answer": "Common pochard",
+    "reasoning": "Document 7 describes Hardley Flood as an area of shallow lagoons and reedbeds that support nesting wildfowl. Document 9 provides information about the common pochard, which is described as a medium-sized diving duck. The question asks about a medium-sized version of a waterfowl found in Hardley Flood, which matches the description of the common pochard.",
+    "selected_titles": [
+      "Hardley Flood",
+      "Common pochard"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 10.330639123916626,
+    "new_tokens": 103
+  },
+  {
+    "id": "5a8f9c3f554299458435d69a",
+    "raw": "{\"reasoning\":\"Document 8 mentions 'Mr. 12 String Guitar' as an album featuring the 12 string guitar of Glen Campbell. Document 3 provides information about Glen Campbell, including his hosting of 'The Glen Campbell Goodtime Hour' on CBS from 1969 to 1972. These two documents together provide the necessary information to answer the question.\",\"answer\":\"CBS\",\"selected_titles\":[\"Mr. 12 String Guitar\",\"Glen Campbell\"]}",
+    "answer": "CBS",
+    "reasoning": "Document 8 mentions 'Mr. 12 String Guitar' as an album featuring the 12 string guitar of Glen Campbell. Document 3 provides information about Glen Campbell, including his hosting of 'The Glen Campbell Goodtime Hour' on CBS from 1969 to 1972. These two documents together provide the necessary information to answer the question.",
+    "selected_titles": [
+      "Mr. 12 String Guitar",
+      "Glen Campbell"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 9.581738233566284,
+    "new_tokens": 100
+  },
+  {
+    "id": "5ab67772554299110f219a12",
+    "raw": "{\"reasoning\":\"J. T. Petty is a filmmaker and video game writer who has written for the survival horror game 'Outlast'. The game 'Outlast' is described as a first-person survival horror video game. Both 'Outlast' and the work of J. T. Petty are in the medium of video games, specifically survival horror games.\",\"answer\":\"Video games\",\"selected_titles\":[\"Petty treason\",\"J. T. Petty\",\"Outlast\"]}",
+    "answer": "Video games",
+    "reasoning": "J. T. Petty is a filmmaker and video game writer who has written for the survival horror game 'Outlast'. The game 'Outlast' is described as a first-person survival horror video game. Both 'Outlast' and the work of J. T. Petty are in the medium of video games, specifically survival horror games.",
+    "selected_titles": [
+      "Petty treason",
+      "J. T. Petty",
+      "Outlast"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.5,
+    "tool_f1": 0.8,
+    "tool_exact": 0,
+    "seconds": 9.496037006378174,
+    "new_tokens": 94
+  },
+  {
+    "id": "5a77c1d95542995d831812a6",
+    "raw": "{\"reasoning\":\"Document 7 mentions that the Bee Cliff overlooks the Watauga River. Document 5 provides the length of the Watauga River, which is 78.5 miles long.\",\"answer\":\"78.5 miles\",\"selected_titles\":[\"Bee Cliff (Tennessee)\",\"Watauga River\"]}",
+    "answer": "78.5 miles",
+    "reasoning": "Document 7 mentions that the Bee Cliff overlooks the Watauga River. Document 5 provides the length of the Watauga River, which is 78.5 miles long.",
+    "selected_titles": [
+      "Bee Cliff (Tennessee)",
+      "Watauga River"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.5714285714285715,
+    "tool_f1": 1.0,
+    "tool_exact": 1,
+    "seconds": 7.044584035873413,
+    "new_tokens": 67
+  },
+  {
+    "id": "5ae7ae9a5542993210983ef2",
+    "raw": "{\"reasoning\":\"The song 'Tainted Love' by Soft Cell was sampled in Rihanna's song 'SOS'. The document mentions that 'SOS' is a dance-pop song which samples Soft Cell's 1981 recording of 'Tainted Love'. Additionally, it is stated that three separate videos were released for 'SOS', matching the information in the question.\",\"answer\":\"Tainted Love\",\"selected_titles\":[\"SOS (Rihanna song)\",\"Mutant Moments\"]}",
+    "answer": "Tainted Love",
+    "reasoning": "The song 'Tainted Love' by Soft Cell was sampled in Rihanna's song 'SOS'. The document mentions that 'SOS' is a dance-pop song which samples Soft Cell's 1981 recording of 'Tainted Love'. Additionally, it is stated that three separate videos were released for 'SOS', matching the information in the question.",
+    "selected_titles": [
+      "SOS (Rihanna song)",
+      "Mutant Moments"
+    ],
+    "qa_em": 1,
+    "qa_f1": 1.0,
+    "tool_f1": 0.5,
+    "tool_exact": 0,
+    "seconds": 9.96346378326416,
+    "new_tokens": 98
+  },
+  {
+    "id": "5ab56e32554299637185c594",
+    "raw": "{\"reasoning\":\"Document 5 mentions that the Random House Tower is used as the headquarters of book publisher Random House and a luxury apartment complex. Document 6 states that Pershing Square Capital Management, an American hedge fund management company, is located at 888 7th Avenue. This indicates that both buildings are used for real estate purposes.\",\"answer\":\"Yes, both Random House Tower and 888 7th Avenue are used for real estate.\",\"selected_titles\":[\"Random House Tower\",\"888 7th Avenue\"]\"}",
+    "answer": "",
+    "reasoning": "",
+    "selected_titles": [],
+    "qa_em": 0,
+    "qa_f1": 0.0,
+    "tool_f1": 0.0,
+    "tool_exact": 0,
+    "seconds": 11.038878917694092,
+    "new_tokens": 112
+  },
+  {
+    "id": "5ae53c9655429960a22e0290",
+    "raw": "{\"reasoning\":\"Document 10 explicitly states that Queen Elizabeth Grammar School in Wakefield is an independent, public school for boys. While it does not specify the exact age range, the context of it being a public school in England suggests it caters to the typical age range of 11 to 18, which aligns with the description in Document 1.\",\"answer\":\"11 to 18\",\"selected_titles\":[\"Queen Elizabeth Grammar School, Wakefield\"]}",
+    "answer": "11 to 18",
+    "reasoning": "Document 10 explicitly states that Queen Elizabeth Grammar School in Wakefield is an independent, public school for boys. While it does not specify the exact age range, the context of it being a public school in England suggests it caters to the typical age range of 11 to 18, which aligns with the description in Document 1.",
+    "selected_titles": [
+      "Queen Elizabeth Grammar School, Wakefield"
+    ],
+    "qa_em": 0,
+    "qa_f1": 0.4444444444444444,
+    "tool_f1": 0.6666666666666666,
+    "tool_exact": 0,
+    "seconds": 10.25969934463501,
+    "new_tokens": 97
+  }
+]
